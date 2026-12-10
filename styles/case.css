@@ -1,0 +1,667 @@
+/* ==========================================================================
+   Project Column Page (case.html) — Precision-Aligned Editorial Monograph
+   Every row enforces uniform aspect ratios matching native media proportions:
+   Zero jagged bottom edges, zero orphan cards, crisp 2.5px #000 frames.
+   ========================================================================== */
+
+.case-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 74px;
+  padding: 0 var(--gap-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background-color: rgba(255, 254, 248, 0.96);
+  border-bottom: 2px solid var(--color-black);
+  z-index: 80;
+}
+
+.case-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid var(--color-black);
+  background-color: var(--color-gold);
+  color: var(--color-dark);
+  text-decoration: none;
+  font-family: var(--font-zh);
+  font-size: 13px;
+  font-weight: 700;
+  transition: background-color 0.2s ease, transform 0.38s var(--ease-spring);
+}
+
+.case-back:hover {
+  background-color: var(--color-blue);
+  color: var(--color-on-blue);
+  transform: translateX(-3px);
+}
+
+.case-switcher {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.case-switcher__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 4px;
+  border: 1.5px solid var(--color-black-12);
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-dark);
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.35s var(--ease-spring);
+}
+
+.case-switcher__link:hover {
+  border-color: var(--color-black);
+  background-color: var(--color-gold);
+  transform: translateY(-2px);
+}
+
+.case-switcher__link.is-current {
+  border-color: var(--color-black);
+  background-color: var(--color-dark);
+  color: var(--color-gold);
+}
+
+.case-pdf-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--color-black);
+  background-color: var(--color-body);
+  color: var(--color-dark);
+  text-decoration: none;
+  font-family: var(--font-zh);
+  font-size: 12.5px;
+  font-weight: 700;
+  transition: background-color 0.2s ease, transform 0.35s var(--ease-spring);
+}
+
+.case-pdf-link:hover {
+  background-color: var(--color-blue);
+  color: var(--color-on-blue);
+  transform: translateY(-2px);
+}
+
+/* Main Editorial Column Container */
+.case-main {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 116px var(--gap-x) 88px;
+}
+
+/* Hero Banner */
+.case-hero {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(20px, 3vw, 44px);
+  row-gap: 24px;
+  align-items: end;
+  padding-bottom: 40px;
+  border-bottom: 2.5px solid var(--color-black);
+}
+
+.case-hero__left {
+  grid-column: 1 / 8;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.case-hero__eyebrow {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.case-hero__num {
+  font-family: var(--font-kinetic);
+  font-size: clamp(54px, 5.8vw, 88px);
+  line-height: 0.85;
+  color: var(--color-blue);
+  font-variation-settings: 'opsz' 144, 'wght' 950, 'wdth' 88, 'slnt' -10;
+}
+
+.case-hero__cat {
+  font-family: var(--font-zh);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 4px;
+  border: 2px solid var(--color-black);
+  background-color: var(--color-gold);
+  color: var(--color-dark);
+}
+
+.case-hero__title {
+  font-family: var(--font-zh);
+  font-size: clamp(30px, 4vw, 56px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--color-dark);
+}
+
+.case-hero__en {
+  font-family: var(--font-playful);
+  font-style: italic;
+  font-size: clamp(13px, 1.2vw, 17px);
+  font-variation-settings: 'wght' 680, 'wdth' 116;
+  color: var(--color-black-32);
+}
+
+.case-hero__right {
+  grid-column: 8 / 13;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.case-hero__lead {
+  font-family: var(--font-zh);
+  font-size: 15px;
+  line-height: 1.78;
+  color: var(--color-dark);
+}
+
+.case-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Flat Editorial Spec Strip */
+.case-specs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 2px solid var(--color-black);
+}
+
+.case-spec {
+  padding: 18px 18px;
+  border-right: 1.5px solid var(--color-black-12);
+}
+
+.case-spec:first-child {
+  padding-left: 0;
+}
+
+.case-spec:last-child {
+  border-right: none;
+}
+
+.case-spec__label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-black-32);
+  margin-bottom: 6px;
+}
+
+.case-spec__val {
+  font-family: var(--font-zh);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+/* Lead Media (Single clean hero spread OR video player — never duplicated!) */
+.case-lead-media {
+  margin-top: 40px;
+}
+
+.case-hero-visual {
+  width: 100%;
+  aspect-ratio: var(--hero-ratio, 16 / 9);
+  border: 2.5px solid var(--color-black);
+  background-color: #f2efe7;
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+  display: block;
+}
+
+.case-hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s var(--ease-out-quart);
+}
+
+.case-hero-visual:hover img {
+  transform: scale(1.02);
+}
+
+/* Editorial Designer's Note — Clean 12-Col Split Matching Monograph Aesthetic */
+.case-note {
+  margin-top: clamp(36px, 5vh, 56px);
+  padding: clamp(28px, 4vh, 44px) 0;
+  border-top: 2px solid var(--color-black);
+  border-bottom: 2px solid var(--color-black);
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap-x);
+  row-gap: 20px;
+  align-items: start;
+}
+
+.case-note__meta {
+  grid-column: 1 / 5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.case-note__badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1.5px solid var(--color-black);
+  background-color: var(--color-gold);
+  color: var(--color-dark);
+}
+
+.case-note__title {
+  font-family: var(--font-zh);
+  font-size: clamp(20px, 2.1vw, 28px);
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--color-dark);
+}
+
+.case-note__en {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--color-black-32);
+}
+
+.case-note__body {
+  grid-column: 5 / 13;
+  padding-left: clamp(20px, 2.8vw, 40px);
+  border-left: 1.5px solid var(--color-black-12);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.case-note__p {
+  font-family: var(--font-zh);
+  font-size: 15px;
+  line-height: 1.88;
+  color: var(--color-dark);
+  max-width: 72ch;
+}
+
+.case-note__p strong {
+  font-weight: 800;
+  color: var(--color-dark);
+  background: linear-gradient(transparent 62%, var(--color-accent3-soft) 62%);
+  padding: 0 2px;
+}
+
+/* Editorial Content Sections */
+.case-section {
+  padding: clamp(52px, 6.8vh, 84px) 0;
+  border-bottom: 1.5px solid var(--color-black-12);
+}
+
+.case-section:last-of-type {
+  border-bottom: none;
+}
+
+.case-section__head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap-x);
+  row-gap: 10px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+
+.case-section__title-block {
+  grid-column: 1 / 7;
+}
+
+.case-section__index {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1.5px solid var(--color-black);
+  background-color: var(--color-blue);
+  color: var(--color-on-blue);
+  margin-bottom: 8px;
+}
+
+.case-section__title {
+  font-family: var(--font-zh);
+  font-size: clamp(22px, 2.4vw, 34px);
+  font-weight: 900;
+  color: var(--color-dark);
+}
+
+.case-section__en {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--color-black-32);
+  margin-top: 4px;
+}
+
+.case-section__desc {
+  grid-column: 7 / 13;
+  font-family: var(--font-zh);
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--color-dark);
+}
+
+/* Precision-Aligned Multi-Row Editorial Grid */
+.case-rows-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.case-row {
+  display: grid;
+  gap: 20px;
+  align-items: start;
+}
+
+.case-row--cols-1 { grid-template-columns: minmax(0, 1fr); }
+.case-row--cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case-row--cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.case-row--cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.case-row--cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+.case-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  min-width: 0;
+}
+
+/* Strict aspect-ratio container ensures every card in a row aligns to the pixel! */
+.case-figure__btn {
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--tile-ratio, 4 / 3);
+  padding: 0;
+  border: 2.5px solid var(--color-black);
+  background-color: #f2efe7;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.case-figure__btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s var(--ease-out-quart);
+}
+
+/* Clean warm museum mat for transparent cutouts, phone UI screens & character sheets */
+.case-figure__btn--contain {
+  padding: 12px;
+  background-color: #f2efe7;
+}
+
+.case-figure__btn--contain img {
+  object-fit: contain;
+}
+
+.case-figure__btn:hover img {
+  transform: scale(1.03);
+}
+
+.case-figure__caption {
+  font-family: var(--font-zh);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-dark);
+  line-height: 1.45;
+}
+
+/* Asymmetric Magazine Split Spread (Chapter 05: Left 3:4 Bottle + Right 2 Stacked 16:9 Shots) */
+.case-split-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.case-split-feature__left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.case-split-feature__left .case-figure__btn {
+  flex: 1;
+  aspect-ratio: auto;
+  min-height: 440px;
+}
+
+.case-split-feature__right {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+.case-split-feature__right .case-figure {
+  height: 100%;
+}
+
+.case-split-feature__right .case-figure__btn {
+  flex: 1;
+  aspect-ratio: 16 / 9;
+}
+
+/* Storyboard 6-Shot Cards (Chapter 05 — uniform 16:9 matching 1376x768) */
+.case-grid--storyboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.case-shot {
+  border: 2.5px solid var(--color-black);
+  background-color: var(--color-body);
+  display: flex;
+  flex-direction: column;
+}
+
+.case-shot__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  border-bottom: 2px solid var(--color-black);
+  background-color: var(--color-gold);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.case-shot__img-btn {
+  border: none;
+  padding: 0;
+  background: #111;
+  cursor: pointer;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.case-shot__img-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s var(--ease-out-quart);
+}
+
+.case-shot__img-btn:hover img {
+  transform: scale(1.04);
+}
+
+.case-shot__desc {
+  padding: 12px 14px;
+  font-family: var(--font-zh);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-dark);
+}
+
+/* Bottom Next / Prev Chapter Pager */
+.case-pager {
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 2.5px solid var(--color-black);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.case-pager__link {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 24px;
+  border: 2.5px solid var(--color-black);
+  border-radius: 6px;
+  background-color: var(--color-body);
+  color: var(--color-dark);
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.4s var(--ease-spring);
+}
+
+.case-pager__link:hover {
+  background-color: var(--color-gold);
+  transform: translateY(-4px);
+}
+
+.case-pager__link--next {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.case-pager__dir {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-black-32);
+}
+
+.case-pager__link:hover .case-pager__dir {
+  color: var(--color-dark);
+}
+
+.case-pager__name {
+  font-family: var(--font-zh);
+  font-size: clamp(18px, 1.8vw, 23px);
+  font-weight: 900;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1020px) {
+  .case-row--cols-5,
+  .case-row--cols-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-row--cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .case-hero__left,
+  .case-hero__right,
+  .case-note__meta,
+  .case-note__body,
+  .case-section__title-block,
+  .case-section__desc {
+    grid-column: 1 / -1;
+  }
+
+  .case-note__body {
+    padding-left: 0;
+    padding-top: 16px;
+    border-left: none;
+    border-top: 1.5px solid var(--color-black-12);
+  }
+
+  .case-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-spec {
+    padding-left: 0;
+    border-right: none;
+    border-bottom: 1.5px solid var(--color-black-12);
+  }
+
+  .case-row--cols-2,
+  .case-row--cols-3,
+  .case-split-feature,
+  .case-grid--storyboard,
+  .case-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .case-switcher {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .case-nav {
+    height: 62px;
+    gap: 10px;
+  }
+
+  .case-main {
+    padding-top: 88px;
+  }
+
+  .case-back,
+  .case-pdf-link {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}

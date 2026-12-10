@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>ZHOU XIAOKANG 周萧康 — Visual Communication Design · Brand × AIGC × Digital Product</title>
+  <meta
+    name="description"
+    content="周萧康个人作品集 — 视觉传达设计 · 品牌包装 × AIGC 商业视觉 × 独立数字产品"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="周萧康 ZHOU XIAOKANG — 2026 视觉传达设计作品集" />
+  <meta property="og:description" content="视觉传达设计 · 品牌包装 × AIGC 商业视觉 × 独立数字产品（含 5 个全案作品与 15s 商业 TVC 成片）" />
+  <meta property="og:image" content="./og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta name="asset-base" content="." />
+  <!-- Locally Bundled Variable Fonts (Zero External Google Fonts Dependency) -->
+  <link rel="preload" href="./fonts/RobotoFlex-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./styles/app.bundle.css?v=20261210232459" />
+  <!-- Retry single-bundle script automatically if overseas CDN drops the connection -->
+  <script>
+    window.__zxkRetryScript = function (oldEl) {
+      if (!oldEl) return;
+      var tries = Number(oldEl.getAttribute('data-retry') || 0);
+      if (tries >= 2) return;
+      window.setTimeout(function () {
+        var base = oldEl.getAttribute('data-base-src') || (oldEl.getAttribute('src') || '');
+        if (!base) return;
+        var s = document.createElement('script');
+        s.defer = true;
+        s.setAttribute('data-retry', String(tries + 1));
+        s.setAttribute('data-base-src', base);
+        s.src = base + (base.indexOf('?') >= 0 ? '&' : '?') + 'r=' + (tries + 1) + '_' + (Date.now() % 10000);
+        s.onerror = function () { window.__zxkRetryScript(s); };
+        (document.body || document.head).appendChild(s);
+      }, 1400 * (tries + 1));
+    };
+  </script>
+</head>
+<body>
+  <!-- Pure-CSS Custom Kinetic Cursor (Zero Images) -->
+  <div class="zxk-cursor" id="zxkCursor" aria-hidden="true">
+    <span class="zxk-cursor__dot"></span>
+    <span class="zxk-cursor__pill" id="zxkCursorLabel">PLAY</span>
+  </div>
+
+  <!-- Floating Hover Media Preview for Archive Section (Image & Video) -->
+  <div class="zxk-hover-preview" id="archiveHoverPreview" aria-hidden="true">
+    <img id="archiveHoverImg" alt="" />
+    <video id="archiveHoverVideo" muted loop playsinline preload="metadata" hidden></video>
+    <span class="zxk-hover-preview__badge" id="archiveHoverBadge" hidden>▶ 1080P 配乐短片</span>
+  </div>
+
+  <!-- ======================================================================
+       Top Minimalist Floating Navigation (12-Col Editorial Grid)
+       ====================================================================== -->
+  <header class="zxk-header" id="siteHeader" role="banner">
+    <div class="zxk-header__grid">
+      <div class="zxk-header__brand">
+        <a href="#top" class="zxk-header__brand-link" data-cursor="TOP ↑">
+          <span class="zxk-header__brand-en">ZHOU XIAOKANG</span>
+          <span class="zxk-header__brand-zh">周萧康</span>
+        </a>
+      </div>
+
+      <div class="zxk-header__role">
+        <p class="zxk-nav-strong">视觉传达设计</p>
+        <p class="zxk-nav-muted">品牌包装 × AIGC × 独立产品</p>
+      </div>
+
+      <div class="zxk-header__loc">
+        <p class="zxk-nav-strong">HUT · China</p>
+        <p class="zxk-nav-muted">2026 Portfolio</p>
+      </div>
+
+      <div class="zxk-header__menu">
+        <button
+          type="button"
+          class="zxk-menu-btn"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="menuOverlay"
+          data-cursor="MENU"
+        >
+          <span class="zxk-menu-btn__mask" id="menuBtnMask" data-zxk-roll="MENU">MENU</span>
+          <span class="zxk-menu-btn__plus" aria-hidden="true">+</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       Full-Screen Editorial Menu Overlay (#FFFEF8 Flat, Zero Shadows)
+       ====================================================================== -->
+  <aside
+    class="zxk-overlay"
+    id="menuOverlay"
+    aria-label="Portfolio Menu & Deliverables"
+    aria-hidden="true"
+  >
+    <div class="zxk-overlay__inner">
+      <div class="zxk-overlay__head">
+        <div class="zxk-overlay__brand">
+          <span class="zxk-overlay__name-en">ZHOU XIAOKANG</span>
+          <span class="zxk-overlay__name-zh" id="menuNameZh">周萧康</span>
+        </div>
+        <span class="zxk-overlay__meta">2026 / PORTFOLIO INDEX</span>
+      </div>
+
+      <div class="zxk-overlay__body">
+        <nav class="zxk-overlay__nav" aria-label="Main Sections">
+          <a href="#work" class="zxk-overlay__link" data-menu-jump data-cursor="VIEW">
+            <span class="zxk-overlay__link-mask" data-zxk-roll="WORK">WORK</span>
+            <span class="zxk-overlay__count" id="menuWorkCount">05</span>
+          </a>
+          <a href="#archive" class="zxk-overlay__link" data-menu-jump data-cursor="VIEW">
+            <span class="zxk-overlay__link-mask" data-zxk-roll="ARCHIVE">ARCHIVE</span>
+            <span class="zxk-overlay__count" id="menuArchiveCount">03</span>
+          </a>
+          <a href="#about" class="zxk-overlay__link" data-menu-jump data-cursor="VIEW">
+            <span class="zxk-overlay__link-mask" data-zxk-roll="ABOUT">ABOUT</span>
+            <span class="zxk-overlay__count">CV</span>
+          </a>
+        </nav>
+
+        <div class="zxk-overlay__aside">
+          <div class="zxk-overlay__group">
+            <p class="zxk-overlay__meta">快捷直达 · QUICK ACCESS</p>
+            <div class="zxk-files" id="menuDeliverablesList" data-ssg="1">
+              <a class="zxk-file-item" href="./files/resume-2026.pdf?v=20261208" target="_blank" rel="noopener" data-cursor="打开 ↗"><div><div class="zxk-file-item__title">个人简历 · 2026 版（PDF）</div><div class="zxk-file-item__usage">一页 A4 排版 · 含证件照（0.77MB）</div></div><span class="zxk-file-item__badge">查看 PDF ↗</span></a>
+              <a class="zxk-file-item" href="./files/portfolio-2026.pdf" target="_blank" rel="noopener" data-cursor="打开 ↗"><div><div class="zxk-file-item__title">个人作品集 · 2026 完整版（22 页）</div><div class="zxk-file-item__usage">完整作品集 PDF（&lt;15MB）</div></div><span class="zxk-file-item__badge">查看 PDF ↗</span></a>
+              <a class="zxk-file-item" href="./case.html?id=suxing" data-cursor="打开 ↗"><div><div class="zxk-file-item__title">溯星 suxing-focus · 独立离线专注 App</div><div class="zxk-file-item__usage">含宣传演示视频、核心界面与 GitHub 开源仓库</div></div><span class="zxk-file-item__badge">进入专栏 ↗</span></a>
+              <a class="zxk-file-item" href="./case.html?id=tvc" data-cursor="打开 ↗"><div><div class="zxk-file-item__title">青春方程式 · 15s 商业 TVC 终版</div><div class="zxk-file-item__usage">含 2.39:1 终版视频、黄金螺旋瓶型与 6 镜分镜</div></div><span class="zxk-file-item__badge">进入专栏 ↗</span></a>
+            </div>
+          </div>
+
+          <div class="zxk-overlay__group">
+            <p class="zxk-overlay__meta">联系我 · CONTACT（点击复制）</p>
+            <div class="zxk-social-row" id="menuContactRow" data-ssg="1">
+              <button type="button" class="zxk-social-link" data-cursor="复制" data-copy-label="邮箱" data-copy-value="2428215638@qq.com"><span>邮箱</span><span class="zxk-social-link__val">2428215638@qq.com</span><span class="zxk-social-link__hint">复制</span></button>
+              <button type="button" class="zxk-social-link" data-cursor="复制" data-copy-label="微信" data-copy-value="_22112112212"><span>微信</span><span class="zxk-social-link__val">_22112112212</span><span class="zxk-social-link__hint">复制</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       HERO SECTION — Zero Images · Pure Kinetic Typography & Tilted Reel
+       ====================================================================== -->
+  <section class="zxk-hero" id="top">
+    <h1 class="sr-only">
+      周萧康 Zhou Xiaokang — 视觉传达设计 · 品牌包装 × AIGC 商业视觉 × 独立数字产品
+    </h1>
+
+    <div class="zxk-hero__top" aria-hidden="true">
+      <div
+        class="zxk-kinetic-word zxk-kinetic-word--top"
+        id="kineticTop"
+        data-kinetic-word="ZHOU"
+        data-cursor="PLAY"
+      ><span class="zxk-char">Z</span><span class="zxk-char">H</span><span class="zxk-char">O</span><span class="zxk-char">U</span></div>
+    </div>
+
+    <div class="zxk-hero__bottom-word" aria-hidden="true">
+      <div
+        class="zxk-kinetic-word zxk-kinetic-word--bottom"
+        id="kineticBottom"
+        data-kinetic-word="XIAOKANG"
+        data-cursor="PLAY"
+      ><span class="zxk-char">X</span><span class="zxk-char">I</span><span class="zxk-char">A</span><span class="zxk-char">O</span><span class="zxk-char">K</span><span class="zxk-char">A</span><span class="zxk-char">N</span><span class="zxk-char">G</span></div>
+    </div>
+
+    <div class="zxk-stage-wrap" aria-label="Kinetic Typography Positioning Reel">
+      <div
+        class="zxk-reel-card"
+        id="kineticReelCard"
+        role="button"
+        tabindex="0"
+        aria-label="Click to switch kinetic typography reel slide"
+        data-slide="0"
+        data-cursor="NEXT →"
+      >
+        <div class="zxk-slide is-active" data-slide-index="0">
+          <div class="zxk-slide__top">
+            <span class="zxk-slide__tag">01 / 04</span>
+            <span class="zxk-slide__tag">VISUAL COMMUNICATION</span>
+          </div>
+          <div class="zxk-slide__art zxk-art--playful">
+            <span class="zxk-bounce-glyph" style="--r: -9deg; --y: 6px; --d: 0ms;">周</span>
+            <span class="zxk-bounce-glyph zxk-bounce-glyph--dot" style="--r: 12deg; --y: -14px; --d: 60ms;">·</span>
+            <span class="zxk-bounce-glyph" style="--r: 7deg; --y: -6px; --d: 110ms;">萧</span>
+            <span class="zxk-bounce-glyph" style="--r: -11deg; --y: 10px; --d: 170ms;">康</span>
+          </div>
+          <div class="zxk-slide__foot">
+            <span>视觉传达设计 · 湖南工业大学</span>
+            <span>CLICK / HOVER</span>
+          </div>
+        </div>
+
+        <div class="zxk-slide" data-slide-index="1">
+          <div class="zxk-slide__top">
+            <span class="zxk-slide__tag">02 / 04</span>
+            <span class="zxk-slide__tag">BRAND &amp; PACKAGING</span>
+          </div>
+          <div class="zxk-slide__art zxk-art--anybody">
+            <span class="zxk-reel-line">BRAND</span>
+            <span class="zxk-reel-line zxk-reel-line--tight">PACKAGING</span>
+          </div>
+          <div class="zxk-slide__foot">
+            <span>品牌包装 · 纳爱斯 CNICE · 青春方程式</span>
+            <span>02 WORKS</span>
+          </div>
+        </div>
+
+        <div class="zxk-slide" data-slide-index="2">
+          <div class="zxk-slide__top">
+            <span class="zxk-slide__tag">03 / 04</span>
+            <span class="zxk-slide__tag">COMMERCIAL WORKFLOW</span>
+          </div>
+          <div class="zxk-slide__art zxk-art--roboto">
+            <span class="zxk-reel-line">AIGC × TVC</span>
+            <span class="zxk-reel-line zxk-reel-line--sub">COMMERCIAL VISUAL</span>
+          </div>
+          <div class="zxk-slide__foot">
+            <span>秒思 Muse AI · 15s 商业广告成片</span>
+            <span>WORKFLOW</span>
+          </div>
+        </div>
+
+        <div class="zxk-slide" data-slide-index="3">
+          <div class="zxk-slide__top">
+            <span class="zxk-slide__tag">04 / 04</span>
+            <span class="zxk-slide__tag">INDEPENDENT PRODUCT &amp; IP</span>
+          </div>
+          <div class="zxk-slide__art zxk-art--mixed">
+            <span class="zxk-reel-line zxk-reel-line--wide">DIGITAL</span>
+            <span class="zxk-reel-line zxk-reel-line--narrow">PRODUCT × IP</span>
+          </div>
+          <div class="zxk-slide__foot">
+            <span>溯星 App（UI &amp; Code）· 二二 ERER</span>
+            <span>05 + 03 WORKS</span>
+          </div>
+        </div>
+
+        <div class="zxk-reel-progress" aria-hidden="true">
+          <span class="zxk-reel-progress__bar" id="reelProgressBar"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="zxk-hero__scroller">
+      <a href="#work" class="zxk-scroll-pill" id="scrollPill" data-cursor="SCROLL">
+        <span class="zxk-scroll-pill__track">
+          <span class="zxk-scroll-pill__seg">
+            <span class="zxk-scroll-bar"></span>
+            <span>SCROLL</span>
+            <span class="zxk-scroll-bar"></span>
+            <span id="scrollWorkCount">05 个精选全案</span>
+          </span>
+          <span class="zxk-scroll-pill__seg" aria-hidden="true">
+            <span class="zxk-scroll-bar"></span>
+            <span>SCROLL</span>
+            <span class="zxk-scroll-bar"></span>
+            <span id="scrollWorkCountClone">05 个精选全案</span>
+          </span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Kinetic Marquee Divider Ribbon -->
+  <div class="zxk-ribbon" aria-hidden="true">
+    <div class="zxk-ribbon__track">
+      <div class="zxk-ribbon__chunk">
+        <span>SELECTED WORKS 05</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>BRAND PACKAGING</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>AIGC COMMERCIAL VISUAL</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>INDEPENDENT PRODUCT</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>15S TVC FILM</span>
+        <span class="zxk-ribbon__dot"></span>
+      </div>
+      <div class="zxk-ribbon__chunk">
+        <span>SELECTED WORKS 05</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>BRAND PACKAGING</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>AIGC COMMERCIAL VISUAL</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>INDEPENDENT PRODUCT</span>
+        <span class="zxk-ribbon__dot"></span>
+        <span>15S TVC FILM</span>
+        <span class="zxk-ribbon__dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MAIN CONTENT — Featured Projects (05), Archive (03), About & Deliverables
+       ====================================================================== -->
+  <main>
+    <!-- 01 · Featured Projects (Wide Asymmetric Editorial Spreads) -->
+    <section class="zxk-section" id="work" aria-labelledby="workHeading">
+      <div class="zxk-section-head sr-reveal">
+        <div class="zxk-section-head__title-wrap">
+          <div class="zxk-section-head__eyebrow">
+            <span class="zxk-pill-badge">01 / FEATURED</span>
+            <span>2024 — 2026 SELECTED CASE STUDIES</span>
+          </div>
+          <h2 class="zxk-section-head__title" id="workHeading">
+            SELECTED <span class="zxk-section-head__title--accent">WORK</span>
+          </h2>
+        </div>
+        <div class="zxk-section-head__meta">
+          <span class="zxk-pill-badge zxk-pill-badge--blue" id="workSectionBadge">05 CHAPTERS</span>
+          <p class="zxk-section-head__desc">
+            收录 5 个商业与独立设计项目，点击任意画面或缩略图可展开单章图集；第 05 章内置 15 秒 2.39:1 商业广告成片播放。
+          </p>
+        </div>
+      </div>
+
+      <div class="zxk-projects-stack" id="featuredProjectsRoot" data-ssg="1">
+        <article id="project-suxing" class="zxk-project sr-reveal">
+          <div class="zxk-project__media">
+          <button type="button" class="zxk-project__hero-btn" data-open-idx="0" data-cursor="查看大图" aria-label="打开《溯星 suxing-focus》精选图集" style="background-image:url('data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASocABAAPuloq06pJiQiMAgBIB0JZQCo9B5AS5pIOFungAD+1rCUCtkS3WmuAt24dvC1HZBGoVRYP9NM9JiewC0WIAA=');">
+            <img class="zxk-project__hero-img" src="./assets/suxing/scene_01_day_splash.webp" alt="溯星 suxing-focus" loading="eager" fetchpriority="high" decoding="async" />
+            <span class="zxk-project__hero-caption">点击浏览图集 · 17 张 ↗</span>
+          </button>
+          <div class="zxk-tvc-cinema" data-cursor="播放">
+            <div class="zxk-tvc-cinema__bar"><span>《溯星 suxing-focus》产品宣传演示视频</span><span>SUXING PROMO · 16:9 MP4</span></div>
+            <video class="zxk-tvc-cinema__video zxk-tvc-cinema__video--16x9" controls playsinline preload="none" poster="./assets/suxing/scene_04_day_focus.webp" style="background-image:url('data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASocABAAPulkq04pJaQiMAgBIB0JZQCsAB5AS5pIMlswAAD+1rCUCtkS3WmuAt24d+NOm9R1ziIJmECLGvQ7HPAOJxTeQAAA');"><source src="./assets/suxing/suxing-promo.mp4" type="video/mp4" />您的浏览器暂不支持 HTML5 视频播放。</video>
+          </div>
+            <div class="zxk-thumb-strip">
+            <button type="button" class="zxk-thumb-btn" data-open-idx="1" data-cursor="VIEW" aria-label="Open 溯星 suxing-focus image 2"><img src="./assets/_thumbs/suxing/scene_02_hand_today.webp" alt="溯星 suxing-focus" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="2" data-cursor="VIEW" aria-label="Open 溯星 suxing-focus image 3"><img src="./assets/_thumbs/suxing/scene_03_night_dark.webp" alt="溯星 suxing-focus" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="3" data-cursor="VIEW" aria-label="Open 溯星 suxing-focus image 4"><img src="./assets/_thumbs/suxing/scene_04_day_focus.webp" alt="溯星 suxing-focus" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn zxk-thumb-btn--more" data-open-idx="0" data-cursor="图集" aria-label="查看《溯星 suxing-focus》全部 17 张图片"><span>+17</span><span>全部图片</span></button>
+            </div>
+          </div>
+          <div class="zxk-project__story">
+            <div class="zxk-project__num-row"><span class="zxk-project__num">01</span><div class="zxk-palette-dots" aria-label="项目配色"><span class="zxk-palette-dot" style="background-color:#EAE6DE;" title="#EAE6DE"></span><span class="zxk-palette-dot" style="background-color:#141412;" title="#141412"></span><span class="zxk-palette-dot" style="background-color:#D7E5DF;" title="#D7E5DF"></span></div></div>
+            <div><p class="zxk-project__cat">独立数字产品 / UI &amp; UX &amp; Code</p><h3 class="zxk-project__title-zh">溯星 suxing-focus</h3><p class="zxk-project__title-en">SUXING — Independent Offline Focus App</p></div>
+            <p class="zxk-project__summary">主导核心操作逻辑梳理与交互路径精简，建立日夜双色界面规范与原创图标体系；围绕“无打扰沉浸体验”重点打磨开屏逐笔字标动画、专注成长反馈动效及界面过渡微交互。</p>
+            <div class="zxk-tag-list" aria-label="项目关键词标签"><span class="zxk-tag">Independent App</span><span class="zxk-tag">UI/UX</span><span class="zxk-tag">SVG Illustration</span><span class="zxk-tag">Frontend</span><span class="zxk-tag">Open Source</span></div>
+            <div class="zxk-project__actions">
+              <a href="./case.html?id=suxing" class="zxk-btn" data-cursor="进入专栏"><span>进入项目专栏</span><span class="zxk-btn__sub">CASE STUDY</span><span class="zxk-btn__icon" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/kk-made/suxing-focus" target="_blank" rel="noopener" class="zxk-btn zxk-btn--link" data-cursor="打开 ↗"><span>访问 GitHub 开源仓库</span><span class="zxk-btn__sub">GITHUB</span><span class="zxk-btn__icon" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article id="project-erer" class="zxk-project sr-reveal zxk-project--flipped">
+          <div class="zxk-project__media">
+          <button type="button" class="zxk-project__hero-btn" data-open-idx="0" data-cursor="查看大图" aria-label="打开《二二 ERER》精选图集" style="background-image:url('data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBQCdASocABUAPulqqVCpJaOiqAqpIB0JYwDA3DTeBRVol2f6pyVVSE/ng21nQqidWUWWMMAA/vizFij4B8qcjc4Py9EquJIYMzThQYh5FFHiJSOZnV4b65BgcERGyuNz0wOhcpcP0c0RtX4Geykh1nrk/N6MJEDv5nw8fN/yxWi1uURVi5t6dIAAAA==');">
+            <img class="zxk-project__hero-img" src="./assets/erer/art_hero_drifting.webp" alt="二二 ERER" loading="lazy" decoding="async" />
+            <span class="zxk-project__hero-caption">点击浏览图集 · 15 张 ↗</span>
+          </button>
+
+            <div class="zxk-thumb-strip">
+            <button type="button" class="zxk-thumb-btn" data-open-idx="1" data-cursor="VIEW" aria-label="Open 二二 ERER image 2"><img src="./assets/_thumbs/erer/spec_turnaround.webp" alt="二二 ERER" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="2" data-cursor="VIEW" aria-label="Open 二二 ERER image 3"><img src="./assets/_thumbs/erer/scene_01_butterfly_book.webp" alt="二二 ERER" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="3" data-cursor="VIEW" aria-label="Open 二二 ERER image 4"><img src="./assets/_thumbs/erer/scene_gallery_popup_v2.webp" alt="二二 ERER" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn zxk-thumb-btn--more" data-open-idx="0" data-cursor="图集" aria-label="查看《二二 ERER》全部 15 张图片"><span>+15</span><span>全部图片</span></button>
+            </div>
+          </div>
+          <div class="zxk-project__story">
+            <div class="zxk-project__num-row"><span class="zxk-project__num">02</span><div class="zxk-palette-dots" aria-label="项目配色"><span class="zxk-palette-dot" style="background-color:#1B3B6F;" title="#1B3B6F"></span><span class="zxk-palette-dot" style="background-color:#D4AF37;" title="#D4AF37"></span><span class="zxk-palette-dot" style="background-color:#F7F4EE;" title="#F7F4EE"></span><span class="zxk-palette-dot" style="background-color:#B83B2A;" title="#B83B2A"></span></div></div>
+            <div><p class="zxk-project__cat">原创角色 IP / 绘本装帧 / 跨界联名衍生</p><h3 class="zxk-project__title-zh">二二 ERER</h3><p class="zxk-project__title-en">ERER — Original Character IP &amp; Art Storybook</p></div>
+            <p class="zxk-project__summary">以岩彩绀青与箔金绘制的原创角色 IP《二二》，围绕银发猫耳少女与小白猫，延展至绘本装帧、插画与生活周边。</p>
+            <div class="zxk-tag-list" aria-label="项目关键词标签"><span class="zxk-tag">Original IP</span><span class="zxk-tag">Character Design</span><span class="zxk-tag">Editorial Book</span><span class="zxk-tag">Merchandise</span><span class="zxk-tag">Pop-up Exhibition</span></div>
+            <div class="zxk-project__actions">
+              <a href="./case.html?id=erer" class="zxk-btn" data-cursor="进入专栏"><span>进入项目专栏</span><span class="zxk-btn__sub">CASE STUDY</span><span class="zxk-btn__icon" aria-hidden="true">↗</span></a>
+              
+            </div>
+          </div>
+        </article>
+        <article id="project-cnice" class="zxk-project sr-reveal">
+          <div class="zxk-project__media">
+          <button type="button" class="zxk-project__hero-btn" data-open-idx="0" data-cursor="查看大图" aria-label="打开《纳爱斯牙膏 CNICE》精选图集" style="background-image:url('data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASocABAAPulgqU0pJaQiMAgBIB0JZQC7AGlhX2gsOlLe3IJAAP79iCrhjGzrNNhk5WTeTleSSNc2JH18FrLlyiplKHmmcAAA');">
+            <img class="zxk-project__hero-img" src="./assets/cnice/v3_hero_editorial.webp" alt="纳爱斯牙膏 CNICE" loading="lazy" decoding="async" />
+            <span class="zxk-project__hero-caption">点击浏览图集 · 11 张 ↗</span>
+          </button>
+
+            <div class="zxk-thumb-strip">
+            <button type="button" class="zxk-thumb-btn" data-open-idx="1" data-cursor="VIEW" aria-label="Open 纳爱斯牙膏 CNICE image 2"><img src="./assets/_thumbs/cnice/v5_cnice_3tubes.webp" alt="纳爱斯牙膏 CNICE" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="2" data-cursor="VIEW" aria-label="Open 纳爱斯牙膏 CNICE image 3"><img src="./assets/_thumbs/cnice/v3_paper_craft_flatlay.webp" alt="纳爱斯牙膏 CNICE" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="3" data-cursor="VIEW" aria-label="Open 纳爱斯牙膏 CNICE image 4"><img src="./assets/_thumbs/cnice/v3_bathroom_lifestyle.webp" alt="纳爱斯牙膏 CNICE" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn zxk-thumb-btn--more" data-open-idx="0" data-cursor="图集" aria-label="查看《纳爱斯牙膏 CNICE》全部 11 张图片"><span>+11</span><span>全部图片</span></button>
+            </div>
+          </div>
+          <div class="zxk-project__story">
+            <div class="zxk-project__num-row"><span class="zxk-project__num">03</span><div class="zxk-palette-dots" aria-label="项目配色"><span class="zxk-palette-dot" style="background-color:#D7E5DF;" title="#D7E5DF"></span><span class="zxk-palette-dot" style="background-color:#1F3B36;" title="#1F3B36"></span><span class="zxk-palette-dot" style="background-color:#F5F3EE;" title="#F5F3EE"></span></div></div>
+            <div><p class="zxk-project__cat">商业包装设计 / 材质印艺 / 品牌视觉</p><h3 class="zxk-project__title-zh">纳爱斯牙膏 CNICE</h3><p class="zxk-project__title-en">CNICE Oral Care — FMCG Packaging Upgrade</p></div>
+            <p class="zxk-project__summary">围绕「星际亮白」「植萃护龈」「薄荷星球」三条产品线重塑日化包装视觉，以暖白棉纸质感与克制印艺替代传统高光覆膜。</p>
+            <div class="zxk-tag-list" aria-label="项目关键词标签"><span class="zxk-tag">FMCG Packaging</span><span class="zxk-tag">3D Visualization</span><span class="zxk-tag">Print Craft</span><span class="zxk-tag">Campaign Poster</span></div>
+            <div class="zxk-project__actions">
+              <a href="./case.html?id=cnice" class="zxk-btn" data-cursor="进入专栏"><span>进入项目专栏</span><span class="zxk-btn__sub">CASE STUDY</span><span class="zxk-btn__icon" aria-hidden="true">↗</span></a>
+              
+            </div>
+          </div>
+        </article>
+        <article id="project-muse" class="zxk-project sr-reveal zxk-project--flipped">
+          <div class="zxk-project__media">
+          <button type="button" class="zxk-project__hero-btn" data-open-idx="0" data-cursor="查看大图" aria-label="打开《秒思 Muse AI 商业视觉实战》精选图集" style="background-image:url('data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwBACdASoVABwAPuFgo00opaMiMAwBEBwJYgCB4Qiuh1Vqxal5yIi35xw+AAD+3pqzZxymGeD/wignQfQhP2gJMjh36IGfDDKvXhBZZ9sZ0TQA+WdPuWLN8X5uH42wqm1+4ley/xNsIEHBcAA=');">
+            <img class="zxk-project__hero-img" src="./assets/muse/ice_hero_wet.webp" alt="秒思 Muse AI 商业视觉实战" loading="lazy" decoding="async" />
+            <span class="zxk-project__hero-caption">点击浏览图集 · 14 张 ↗</span>
+          </button>
+
+            <div class="zxk-thumb-strip">
+            <button type="button" class="zxk-thumb-btn" data-open-idx="1" data-cursor="VIEW" aria-label="Open 秒思 Muse AI 商业视觉实战 image 2"><img src="./assets/_thumbs/muse/ice_green_hand.webp" alt="秒思 Muse AI 商业视觉实战" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="2" data-cursor="VIEW" aria-label="Open 秒思 Muse AI 商业视觉实战 image 3"><img src="./assets/_thumbs/muse/ice_clear_creek_clean.webp" alt="秒思 Muse AI 商业视觉实战" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="3" data-cursor="VIEW" aria-label="Open 秒思 Muse AI 商业视觉实战 image 4"><img src="./assets/_thumbs/muse/cutout_hand_blue.webp" alt="秒思 Muse AI 商业视觉实战" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn zxk-thumb-btn--more" data-open-idx="0" data-cursor="图集" aria-label="查看《秒思 Muse AI 商业视觉实战》全部 14 张图片"><span>+14</span><span>全部图片</span></button>
+            </div>
+          </div>
+          <div class="zxk-project__story">
+            <div class="zxk-project__num-row"><span class="zxk-project__num">04</span><div class="zxk-palette-dots" aria-label="项目配色"><span class="zxk-palette-dot" style="background-color:#141412;" title="#141412"></span><span class="zxk-palette-dot" style="background-color:#EAE6DE;" title="#EAE6DE"></span><span class="zxk-palette-dot" style="background-color:#7FA69B;" title="#7FA69B"></span></div></div>
+            <div><p class="zxk-project__cat">商业 AIGC 视觉 / 产品融图 / 社交媒体投放</p><h3 class="zxk-project__title-zh">秒思 Muse AI 商业视觉实战</h3><p class="zxk-project__title-en">Muse AI — Commercial Product Visualization &amp; AIGC Workflow</p></div>
+            <p class="zxk-project__summary">服务启初、newpage、Giving、松达、戴可思等母婴消费品牌的小红书商业投放视觉，涵盖冰感材质合成、真实手持实景融图、角色一致与前后肤质对照，保持瓶身文字清晰不变形。</p>
+            <div class="zxk-tag-list" aria-label="项目关键词标签"><span class="zxk-tag">Commercial AIGC</span><span class="zxk-tag">Product Visualization</span><span class="zxk-tag">Xiaohongshu UGC</span><span class="zxk-tag">Consistency Control</span></div>
+            <div class="zxk-project__actions">
+              <a href="./case.html?id=muse" class="zxk-btn" data-cursor="进入专栏"><span>进入项目专栏</span><span class="zxk-btn__sub">CASE STUDY</span><span class="zxk-btn__icon" aria-hidden="true">↗</span></a>
+              
+            </div>
+          </div>
+        </article>
+        <article id="project-tvc" class="zxk-project sr-reveal zxk-project--video-first">
+          <div class="zxk-project__media">
+          <div class="zxk-tvc-cinema" data-cursor="播放">
+            <div class="zxk-tvc-cinema__bar"><span>15 秒 2.39:1 商业广告终版成片</span><span>TVC FINAL CUT · MP4</span></div>
+            <video class="zxk-tvc-cinema__video" controls playsinline preload="none" poster="./assets/tvc/film_motion_coast_239.webp" style="background-image:url('data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASocAAwAPulgqE0pJaQiMAgBIB0JagCdMoADSSfz+eobSkNAAP7erOuh8bGlZCQTibggBeGl1o3cw522xsKYvdyqnHfNvfeAESg6zNhs/peM9guMj7uSpzz1LFmkhflbsfIAAA==');"><source src="./files/tvc-15s-final.mp4" type="video/mp4" />您的浏览器暂不支持 HTML5 视频播放。</video>
+          </div>
+          <button type="button" class="zxk-project__hero-btn" data-open-idx="0" data-cursor="查看大图" aria-label="打开《青春方程式 100% NFC 菠萝汁 · 热带出逃计划》精选图集" style="background-image:url('data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASocABAAPulmq00pJiQiMAgBIB0JYgCdAGlgU3nD4+XYwDIAAP7+Ma01s4yRBCQ3WMbu6cR1krkO3yhQ+ho2QTP4zQaichfKKppO1HyAAAA=');">
+            <img class="zxk-project__hero-img" src="./assets/tvc/tvc_s06_v3.webp" alt="青春方程式 100% NFC 菠萝汁 · 热带出逃计划" loading="lazy" decoding="async" />
+            <span class="zxk-project__hero-caption">点击浏览图集 · 10 张 ↗</span>
+          </button>
+            <div class="zxk-thumb-strip">
+            <button type="button" class="zxk-thumb-btn" data-open-idx="1" data-cursor="VIEW" aria-label="Open 青春方程式 100% NFC 菠萝汁 · 热带出逃计划 image 2"><img src="./assets/_thumbs/tvc/tvc_s05_v3.webp" alt="青春方程式 100% NFC 菠萝汁 · 热带出逃计划" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="2" data-cursor="VIEW" aria-label="Open 青春方程式 100% NFC 菠萝汁 · 热带出逃计划 image 3"><img src="./assets/_thumbs/tvc/tvc_s03_fruit_splash.webp" alt="青春方程式 100% NFC 菠萝汁 · 热带出逃计划" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn" data-open-idx="3" data-cursor="VIEW" aria-label="Open 青春方程式 100% NFC 菠萝汁 · 热带出逃计划 image 4"><img src="./assets/_thumbs/tvc/tvc_s01_v3.webp" alt="青春方程式 100% NFC 菠萝汁 · 热带出逃计划" loading="lazy" decoding="async" /></button>
+            <button type="button" class="zxk-thumb-btn zxk-thumb-btn--more" data-open-idx="0" data-cursor="图集" aria-label="查看《青春方程式 100% NFC 菠萝汁 · 热带出逃计划》全部 10 张图片"><span>+10</span><span>全部图片</span></button>
+            </div>
+          </div>
+          <div class="zxk-project__story">
+            <div class="zxk-project__num-row"><span class="zxk-project__num">05</span><div class="zxk-palette-dots" aria-label="项目配色"><span class="zxk-palette-dot" style="background-color:#F4DF4D;" title="#F4DF4D"></span><span class="zxk-palette-dot" style="background-color:#121210;" title="#121210"></span><span class="zxk-palette-dot" style="background-color:#D99F6F;" title="#D99F6F"></span></div></div>
+            <div><p class="zxk-project__cat">3D 包装造型 / 商业广告分镜 / AI 视频成片</p><h3 class="zxk-project__title-zh">青春方程式 100% NFC 菠萝汁 · 热带出逃计划</h3><p class="zxk-project__title-en">Youth Formula 100% NFC Pineapple Juice — Packaging &amp; 15s TVC</p></div>
+            <p class="zxk-project__summary">以菠萝天然黄金螺旋纹路为灵感的透明玻璃果汁瓶设计，并延伸完成 2.39:1 宽银幕 6 镜分镜脚本与 15 秒商业广告成片制作。</p>
+            <div class="zxk-tag-list" aria-label="项目关键词标签"><span class="zxk-tag">Bottle Packaging</span><span class="zxk-tag">Golden Spiral</span><span class="zxk-tag">15s TVC</span><span class="zxk-tag">Storyboard</span><span class="zxk-tag">AI Video</span></div>
+            <div class="zxk-project__actions">
+              <a href="./case.html?id=tvc" class="zxk-btn" data-cursor="进入专栏"><span>进入项目专栏</span><span class="zxk-btn__sub">CASE STUDY</span><span class="zxk-btn__icon" aria-hidden="true">↗</span></a>
+              <a href="https://kk-made.github.io/tropical-escape-tvc/" target="_blank" rel="noopener" class="zxk-btn zxk-btn--link" data-cursor="观看 ↗"><span>在线观看完整成片</span><span class="zxk-btn__sub">FILM</span><span class="zxk-btn__icon" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 · Extra Archive Projects (Giant Interactive List + Floating Hover Preview) -->
+    <section class="zxk-section zxk-section--tinted" id="archive" aria-labelledby="archiveHeading">
+      <div class="zxk-section-head sr-reveal">
+        <div class="zxk-section-head__title-wrap">
+          <div class="zxk-section-head__eyebrow">
+            <span class="zxk-pill-badge">02 / ARCHIVE</span>
+            <span>EXTENDED VISUAL EXPLORATIONS</span>
+          </div>
+          <h2 class="zxk-section-head__title" id="archiveHeading">
+            MORE <span class="zxk-section-head__title--accent">ARCHIVE</span>
+          </h2>
+        </div>
+        <div class="zxk-section-head__meta">
+          <span class="zxk-pill-badge" id="archiveSectionBadge">03 PROJECTS</span>
+          <p class="zxk-section-head__desc">
+            未收入 22 页精简总集的延展视觉实验、ComfyUI 工作流与 Muse AI 配乐短片。悬停标题实时预览画面，点击展开大图或播放视频。
+          </p>
+        </div>
+      </div>
+
+      <div class="zxk-archive-list" id="archiveListRoot" data-ssg="1">
+        <button type="button" class="zxk-archive-row sr-reveal" data-archive-id="muse-ai-videos" data-cursor="播放"><span class="zxk-archive-row__num">A01</span><span class="zxk-archive-row__title">Muse 视觉实验</span><span class="zxk-archive-row__cat">Muse AI 视频生成 / 1080p 视听剪辑与配乐</span><span class="zxk-archive-row__count">播放 03 支 ↗</span></button>
+        <button type="button" class="zxk-archive-row sr-reveal" data-archive-id="comfyui-lab" data-cursor="查看"><span class="zxk-archive-row__num">A02</span><span class="zxk-archive-row__title">ComfyUI 工作流视觉实验</span><span class="zxk-archive-row__cat">ComfyUI 节点工作流 / AIGC 视觉</span><span class="zxk-archive-row__count">查看 09 张 ↗</span></button>
+        <button type="button" class="zxk-archive-row sr-reveal" data-archive-id="xiaoxiang-duanwu" data-cursor="查看"><span class="zxk-archive-row__num">A03</span><span class="zxk-archive-row__title">AIGC 下的潇湘端午文化</span><span class="zxk-archive-row__cat">城市文旅视觉策划 / AIGC</span><span class="zxk-archive-row__count">查看 03 张 ↗</span></button>
+      </div>
+    </section>
+
+    <!-- 03 · About, Contact & Latest Deliverables Download Hub -->
+    <section class="zxk-section" id="about" aria-labelledby="aboutHeading">
+      <div class="zxk-section-head sr-reveal">
+        <div class="zxk-section-head__title-wrap">
+          <div class="zxk-section-head__eyebrow">
+            <span class="zxk-pill-badge">03 / PROFILE &amp; FILES</span>
+            <span>RESUME · PORTFOLIO PDF · CONTACT</span>
+          </div>
+          <h2 class="zxk-section-head__title" id="aboutHeading">
+            ABOUT <span class="zxk-section-head__title--accent">&amp; FILES</span>
+          </h2>
+        </div>
+        <div class="zxk-section-head__meta">
+          <span class="zxk-pill-badge zxk-pill-badge--blue">AVAILABLE 2026</span>
+          <p class="zxk-section-head__desc">
+            提供 2026 版个人简历（PDF / 在线网页版）、完整作品集及 15s 商业 TVC 成片直链预览与下载。
+          </p>
+        </div>
+      </div>
+
+      <div class="zxk-about-grid">
+        <div class="zxk-about-bio sr-reveal">
+          <p class="zxk-about-lead" id="aboutPositioning">
+            做<mark>视觉</mark>，爱折腾 <mark>AI</mark>——<br />想把无聊的东西，变得<mark>好玩一点</mark>
+          </p>
+          <p class="zxk-about-edu" id="aboutEducation">
+            擅长品牌视觉、AIGC 视觉设计及轻量交互实现。认真做设计，也乐于尝试新玩法——期待加入有趣的团队，一起共事。
+          </p>
+
+          <div class="zxk-contact-grid" id="aboutContactList" data-ssg="1">
+            <button type="button" class="zxk-contact-row" data-cursor="复制" data-copy-label="微信 WECHAT" data-copy-value="_22112112212"><span class="zxk-contact-row__label">微信 WECHAT</span><span class="zxk-contact-row__value">_22112112212 · 点击复制</span></button>
+            <button type="button" class="zxk-contact-row" data-cursor="复制" data-copy-label="邮箱 EMAIL" data-copy-value="2428215638@qq.com"><span class="zxk-contact-row__label">邮箱 EMAIL</span><span class="zxk-contact-row__value">2428215638@qq.com · 点击复制</span></button>
+            <a class="zxk-contact-row" href="https://github.com/kk-made" target="_blank" rel="noopener" data-cursor="打开 ↗"><span class="zxk-contact-row__label">代码仓库 GITHUB</span><span class="zxk-contact-row__value">github.com/kk-made · 前往主页 ↗</span></a>
+          </div>
+        </div>
+
+        <div class="zxk-deliverables-hub sr-reveal">
+          <div class="zxk-deliverables-hub__head">
+            <span>最新交付文件下载 · 2026</span>
+            <span>LATEST DELIVERABLES</span>
+          </div>
+          <div class="zxk-deliverables-hub__list" id="aboutDeliverablesList" data-ssg="1">
+            <a class="zxk-dl-row" href="./files/resume-2026.pdf?v=20261208" target="_blank" rel="noopener" data-cursor="打开 ↗"><div><div class="zxk-dl-row__title">个人简历 · 2026 版（PDF）</div><div class="zxk-dl-row__usage">一页 A4 排版 · 含证件照（0.77MB）</div></div><span class="zxk-dl-row__action">预览 / 下载 PDF ↗</span></a>
+            <a class="zxk-dl-row" href="./files/html/resume-2026.html?v=20261208" target="_blank" rel="noopener" data-cursor="打开 ↗"><div><div class="zxk-dl-row__title">个人简历 · 2026 版（在线网页版）</div><div class="zxk-dl-row__usage">网页版简历 · 支持浏览器直接查看与打印</div></div><span class="zxk-dl-row__action">在线浏览 ↗</span></a>
+            <a class="zxk-dl-row" href="./files/portfolio-2026.pdf" target="_blank" rel="noopener" data-cursor="打开 ↗"><div><div class="zxk-dl-row__title">个人作品集 · 2026 完整版（22 页）</div><div class="zxk-dl-row__usage">完整作品集 PDF，适合在线翻阅与投递（&lt;15MB）</div></div><span class="zxk-dl-row__action">预览 / 下载 PDF ↗</span></a>
+            <a class="zxk-dl-row" href="./files/html/portfolio-2026.html" target="_blank" rel="noopener" data-cursor="打开 ↗"><div><div class="zxk-dl-row__title">个人作品集 · 2026 网页版画册</div><div class="zxk-dl-row__usage">完整网页版作品集，浏览器直接阅读</div></div><span class="zxk-dl-row__action">在线翻阅 ↗</span></a>
+            <a class="zxk-dl-row" href="./files/tvc-15s-final.mp4" target="_blank" rel="noopener" data-cursor="打开 ↗"><div><div class="zxk-dl-row__title">青春方程式 · 15s 商业 TVC 终版</div><div class="zxk-dl-row__usage">15秒 2.39:1 商业广告最终成片（MP4）</div></div><span class="zxk-dl-row__action">观看 / 下载 MP4 ↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Giant Kinetic Footer -->
+  <footer class="zxk-footer">
+    <div class="zxk-footer__marquee">
+      <span class="zxk-footer__giant" data-cursor="FUN!">MAKE THINGS FUN</span>
+    </div>
+    <div class="zxk-footer__bar">
+      <span>© 2026 周萧康 ZHOU XIAOKANG · 个人视觉传达作品集</span>
+      <a href="#top" class="zxk-top-btn" data-cursor="顶部 ↑">返回顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Curated Gallery Lightbox -->
+  <div
+    class="zxk-lightbox"
+    id="galleryLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-label="Project Image Gallery"
+  >
+    <div class="zxk-lightbox__top">
+      <div>
+        <span class="zxk-lightbox__title" id="lightboxTitle"></span>
+        <span class="zxk-lightbox__counter" id="lightboxCounter"></span>
+      </div>
+      <button type="button" class="zxk-lightbox__close" id="lightboxClose" data-cursor="关闭">
+        关闭 ×
+      </button>
+    </div>
+    <div class="zxk-lightbox__stage">
+      <button type="button" class="zxk-lightbox__nav zxk-lightbox__nav--prev" id="lightboxPrev" aria-label="Previous media" data-cursor="PREV">
+        ←
+      </button>
+      <img class="zxk-lightbox__img" id="lightboxImg" alt="" />
+      <video class="zxk-lightbox__video" id="lightboxVideo" controls playsinline preload="metadata" hidden></video>
+      <button type="button" class="zxk-lightbox__nav zxk-lightbox__nav--next" id="lightboxNext" aria-label="Next media" data-cursor="NEXT">
+        →
+      </button>
+    </div>
+    <div class="zxk-lightbox__strip" id="lightboxStrip"></div>
+  </div>
+
+  <div class="zxk-toast" id="previewToast" role="status" aria-live="polite"></div>
+
+  <script defer src="./js/app.bundle.js?v=20261210232459" data-base-src="./js/app.bundle.js?v=20261210232459" onerror="window.__zxkRetryScript&&window.__zxkRetryScript(this)"></script>
+</body>
+</html>

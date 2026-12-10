@@ -1,0 +1,2517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>周萧康 ZHOU XIAOKANG — 2026 个人作品集</title>
+  <style>
+    @font-face {
+      font-family: 'EditorialSerif';
+      /* local Windows font removed for web deploy */
+      font-weight: 200 900;
+    }
+    @font-face {
+      font-family: 'EditorialSans';
+      /* local Windows font removed for web deploy */
+      font-weight: 200 900;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --darkroom: #000000;
+      --obsidian: #0E0F12;
+      --graphite: #15171C;
+      --alabaster: #F5F4F0;
+      --paper: #FFFFFF;
+      --warm-paper: #FAF8F3;
+      --ink: #111216;
+      --muted: #6E7178;
+      --hairline: rgba(17, 18, 22, 0.11);
+      --hairline-dark: rgba(255, 255, 255, 0.12);
+      --vermilion: #E5324B;
+      --suxing-bronze: #9C7B48;
+      --erer-indigo: #23466E;
+      --erer-gold: #C8A559;
+      --cnice-teal: #00A6AB;
+      --tvc-sun: #FFE661;
+      --tvc-leaf: #6BA96B;
+    }
+
+    body {
+      background: #E8E6E0;
+      color: var(--ink);
+      font-family: 'EditorialSans', "Helvetica Neue", "PingFang SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      justify-content: center;
+      padding: 28px 0 56px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Floating Navigation Bar (Hidden on ?clean=1 and print) */
+    .float-nav {
+      position: fixed;
+      top: 14px;
+      right: 18px;
+      z-index: 400;
+      display: flex;
+      gap: 4px;
+      background: rgba(14, 15, 18, 0.90);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      padding: 6px 9px;
+    }
+    .float-nav button {
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 10.5px;
+      letter-spacing: 0.10em;
+      padding: 5px 9px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .float-nav button:hover { color: #FFFFFF; }
+    .float-nav button.primary {
+      background: #FFFFFF;
+      color: #0E0F12;
+      font-weight: 700;
+    }
+
+    /* Master Stream */
+    .portfolio-stream {
+      width: 1200px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .print-page {
+      width: 1200px;
+      display: flex;
+      flex-direction: column;
+    }
+    .board {
+      width: 1200px;
+      height: 896px;
+      position: relative;
+      overflow: hidden;
+      background: var(--paper);
+      box-shadow: 0 20px 56px rgba(17, 18, 22, 0.12);
+    }
+
+    /* Whisper-Quiet Editorial Folio */
+    .folio {
+      position: absolute;
+      right: 38px;
+      bottom: 8px;
+      z-index: 30;
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      color: rgba(17, 18, 22, 0.42);
+      text-transform: uppercase;
+      pointer-events: none;
+    }
+    .folio.light { color: rgba(255, 255, 255, 0.45); }
+
+    /* Quiet Margin Captions (replaces clunky floating stickers) */
+    .cap-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      text-transform: uppercase;
+      padding-top: 7px;
+    }
+    .cap-line .cn {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      text-transform: none;
+    }
+    .cap-line.dark { color: rgba(255, 255, 255, 0.46); }
+    .cap-line.dark .cn { color: rgba(255, 255, 255, 0.86); }
+
+    .img-fit {
+      position: relative;
+      overflow: hidden;
+      background: #EAE9E4;
+    }
+    .img-fit img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .img-contain {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .img-contain img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* ===================================================================
+       P01: NEO-EDITORIAL CONTEMPORARY EXHIBITION COVER
+       =================================================================== */
+    .neo-cover {
+      background: var(--alabaster);
+      color: var(--ink);
+      padding: 32px 42px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    /* Subtle Swiss architectural crosshairs & background index numeral */
+    .neo-cover::before {
+      content: '26';
+      position: absolute;
+      right: 26px;
+      top: 44px;
+      font-family: 'EditorialSans', sans-serif;
+      font-size: 236px;
+      font-weight: 200;
+      line-height: 0.85;
+      letter-spacing: -0.06em;
+      color: rgba(17, 18, 22, 0.045);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .nc-top {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(17, 18, 22, 0.14);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .nc-top .brand-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--ink);
+    }
+    .nc-top .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--vermilion);
+      display: inline-block;
+    }
+
+    .nc-head {
+      position: relative;
+      z-index: 4;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: end;
+      gap: 32px;
+      padding: 18px 0 6px;
+    }
+    .nc-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .nc-super {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      color: var(--vermilion);
+      text-transform: uppercase;
+    }
+    .nc-h1-row {
+      display: flex;
+      align-items: baseline;
+      gap: 20px;
+    }
+    .nc-h1 {
+      font-family: 'EditorialSans', sans-serif;
+      font-size: 74px;
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .nc-h1-sub {
+      font-family: 'EditorialSerif', serif;
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      color: rgba(17, 18, 22, 0.48);
+    }
+    .nc-meta-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+      gap: 10px;
+      padding-bottom: 6px;
+    }
+    .nc-disciplines {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .nc-chip {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      padding: 4px 10px;
+      border: 1px solid rgba(17, 18, 22, 0.18);
+      color: var(--ink);
+      text-transform: uppercase;
+    }
+    .nc-tagline {
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: #4D5057;
+      max-width: 390px;
+    }
+
+    /* Kinetic Staggered Gallery Wall (5 varied-proportion specimens, NOT 5 dull identical boxes) */
+    .nc-gallery {
+      position: relative;
+      z-index: 4;
+      height: 504px;
+      display: grid;
+      grid-template-columns: 204px 248px 206px 196px 210px;
+      gap: 13px;
+      align-items: end;
+      padding: 6px 0 8px;
+    }
+    .nc-spec {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .nc-spec-frame {
+      overflow: hidden;
+      background: #E2E1DC;
+      box-shadow: 0 18px 40px rgba(17, 18, 22, 0.08);
+    }
+    .nc-spec-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    /* Deliberate architectural height & offset choreography */
+    .nc-s1 { margin-bottom: 54px; }
+    .nc-s1 .nc-spec-frame { height: 348px; }
+    .nc-s2 { margin-bottom: 0; }
+    .nc-s2 .nc-spec-frame { height: 266px; }
+    .nc-s3 { margin-bottom: 76px; }
+    .nc-s3 .nc-spec-frame { height: 312px; }
+    .nc-s4 { margin-bottom: 18px; }
+    .nc-s4 .nc-spec-frame { height: 356px; }
+    .nc-s5 { margin-bottom: 46px; }
+    .nc-s5 .nc-spec-frame { height: 292px; }
+
+    .nc-spec-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-top: 1px solid rgba(17, 18, 22, 0.16);
+      padding-top: 7px;
+    }
+    .nc-spec-meta .idx {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: var(--vermilion);
+    }
+    .nc-spec-meta .nm {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    .nc-spec-cat {
+      font-size: 8.5px;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .nc-foot {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid rgba(17, 18, 22, 0.14);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.20em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .nc-foot strong { color: var(--ink); font-weight: 700; }
+
+    /* ===================================================================
+       CH.01 SUXING (P02–P05): JAPANESE PAPER-CRAFT × ARCHITECTURAL TECH
+       =================================================================== */
+    .sx-p02 {
+      display: grid;
+      grid-template-columns: 492px 708px;
+      background: #F6F3EC;
+    }
+    .sx-p02-left {
+      padding: 40px 42px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+    .sx-big-idx {
+      font-family: 'EditorialSans', sans-serif;
+      font-size: 112px;
+      font-weight: 200;
+      line-height: 0.86;
+      letter-spacing: -0.04em;
+      color: rgba(156, 123, 72, 0.22);
+    }
+    .sx-h1 {
+      font-family: 'EditorialSerif', serif;
+      font-size: 62px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: #211E1A;
+      margin: 12px 0 8px;
+    }
+    .sx-sub {
+      font-family: "Georgia", serif;
+      font-style: italic;
+      font-size: 15.5px;
+      color: #7A7062;
+      margin-bottom: 18px;
+    }
+    .sx-desc {
+      font-size: 13px;
+      line-height: 1.9;
+      color: #4A453D;
+    }
+    .github-card {
+      background: #FFFFFF;
+      color: #24211D;
+      border: 1px solid rgba(156, 123, 72, 0.24);
+      box-shadow: 0 12px 28px rgba(36, 33, 29, 0.06);
+      padding: 18px 20px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    .github-card img {
+      width: 86px;
+      height: 86px;
+      background: #FFFFFF;
+      padding: 4px;
+      border: 1px solid rgba(36, 33, 29, 0.08);
+      display: block;
+      flex-shrink: 0;
+    }
+
+    /* P03: Staggered Day vs Night Polarity (ZERO cropped handhelds!) */
+    .sx-p03 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .sx-day-pane {
+      background: #F6F3EC;
+      padding: 32px 30px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .sx-night-pane {
+      background: #131210;
+      color: #F5F1E8;
+      padding: 32px 30px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .sx-pane-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(36, 33, 29, 0.12);
+    }
+    .sx-night-pane .sx-pane-top { border-bottom-color: rgba(255, 255, 255, 0.12); }
+    .sx-pane-top h3 {
+      font-family: 'EditorialSerif', serif;
+      font-size: 20px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+    }
+    .sx-pane-top span {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      opacity: 0.52;
+    }
+    .sx-split-body {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 274px 1fr;
+      gap: 20px;
+      align-items: center;
+      padding: 18px 0 8px;
+      min-height: 0;
+    }
+    .sx-hand-portrait {
+      width: 274px;
+      height: 366px; /* exact 3:4 matching 896x1200! */
+      overflow: hidden;
+      background: #E7E3D9;
+    }
+    .sx-hand-portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .sx-stagger-phones {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+    .sx-phone {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 4px;
+      box-shadow: 0 18px 36px rgba(24, 21, 16, 0.12);
+      border: 1px solid rgba(24, 21, 16, 0.08);
+    }
+    .sx-night-pane .sx-phone {
+      background: #23211E;
+      border-color: rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 42px rgba(0, 0, 0, 0.55);
+    }
+    .sx-phone img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+    }
+    .sx-phone.offset-dn { margin-top: 38px; }
+    .sx-wide-strip {
+      height: 236px;
+      overflow: hidden;
+    }
+    .sx-wide-strip img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* P04: Airy Staggered 5-Screen Choreography */
+    .sx-p04 {
+      background: #FAF8F3;
+      padding: 36px 42px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .sx-choreo {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+      align-items: center;
+      padding: 8px 0;
+    }
+    .sx-ch-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+    .sx-ch-col.up { transform: translateY(-18px); }
+    .sx-ch-col.dn { transform: translateY(18px); }
+    .sx-ch-col .frame {
+      width: 100%;
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 5px;
+      box-shadow: 0 20px 40px rgba(32, 28, 22, 0.10);
+      border: 1px solid rgba(32, 28, 22, 0.07);
+    }
+    .sx-ch-col .frame img {
+      width: 100%;
+      height: auto;
+      border-radius: 13px;
+      display: block;
+    }
+    .sx-ch-col .lbl {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #595247;
+    }
+
+    /* P05: Suxing Authentic Usage Scene & Brand Extensions (Light Warm Paper!) */
+    .sx-p05 {
+      background: #F5F3EE;
+      color: var(--ink);
+      padding: 30px 40px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .sx-obj-stage {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 564px 1fr;
+      gap: 20px;
+      min-height: 0;
+    }
+    .sx-obj-right {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 16px;
+      min-height: 0;
+    }
+    .sx-obj-tile {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .sx-obj-tile .img-fit { flex: 1; background: #EAE7DF; }
+
+    /* ===================================================================
+       CH.02 ERER (P06–P09): MUSEUM ART MONOGRAPH (ZERO CROP, PURE IP!)
+       =================================================================== */
+    .er-p06 {
+      background: #FAF8F3;
+      padding: 36px 42px 34px;
+      display: grid;
+      grid-template-columns: 746px 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .er-hero-mat {
+      background: #FFFFFF;
+      padding: 18px;
+      box-shadow: 0 24px 56px rgba(35, 70, 110, 0.08);
+      border: 1px solid rgba(35, 70, 110, 0.08);
+    }
+    .er-hero-mat img {
+      width: 100%;
+      aspect-ratio: 4 / 3; /* exact match to 1200x896 art_hero_drifting.jpg! */
+      object-fit: cover;
+      display: block;
+    }
+    .er-cover-col {
+      height: 100%;
+      padding: 20px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .er-title {
+      font-family: 'EditorialSerif', serif;
+      font-size: 74px;
+      font-weight: 400;
+      letter-spacing: 0.24em;
+      color: var(--erer-indigo);
+      line-height: 1.04;
+    }
+    .er-swatches {
+      display: flex;
+      gap: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(35, 70, 110, 0.14);
+    }
+    .er-sw {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 9.5px;
+      letter-spacing: 0.12em;
+      color: #526274;
+    }
+    .er-sw i {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 1px solid rgba(35, 70, 110, 0.16);
+    }
+
+    /* P07: Character Design Sheet (Zero-Crop Exact Ratios!) */
+    .er-p07 {
+      background: #FFFFFF;
+      padding: 28px 40px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .er-p07-top {
+      height: 360px;
+      background: #FAF9F6;
+      border: 1px solid rgba(35, 70, 110, 0.08);
+      padding: 12px 24px;
+    }
+    .er-p07-bot {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 274px 1fr 330px;
+      gap: 22px;
+      min-height: 0;
+    }
+    /* Exact 0.67 portrait mount for art_fish_hero.jpg (848x1264) */
+    .er-fish-mount {
+      background: #0F2744;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .er-fish-mount img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .er-cat-col {
+      display: grid;
+      grid-template-rows: 1fr 110px;
+      gap: 12px;
+      min-height: 0;
+    }
+
+    /* P08: Butterfly Storybook & Balanced 3-Plate Museum Spread (Zero Crop, Zero Empty Void!) */
+    .er-p08 {
+      background: #F4F1E9;
+      padding: 26px 38px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .er-p08-stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-height: 0;
+    }
+    .er-p08-top {
+      height: 332px;
+      display: grid;
+      grid-template-columns: 594px 1fr; /* 594x332 = exact 1.79 (16:9) for butterfly book! */
+      gap: 16px;
+      min-height: 0;
+    }
+    .er-book-box {
+      height: 100%;
+      overflow: hidden;
+      background: #EAE5DA;
+    }
+    .er-book-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .er-card-box {
+      height: 100%;
+      overflow: hidden;
+      background: #EAE5DA;
+    }
+    .er-card-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .er-p08-bot {
+      flex: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 18px;
+      min-height: 0;
+    }
+    .er-plate-card {
+      background: #FFFFFF;
+      padding: 10px;
+      border: 1px solid rgba(35, 70, 110, 0.08);
+      box-shadow: 0 12px 28px rgba(35, 70, 110, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      min-height: 0;
+    }
+    .er-plate-card img {
+      height: 100%;
+      width: auto;
+      display: block;
+    }
+
+    /* P09: Contemporary Art Gallery Exhibition & Collectible Merch Mockups */
+    .er-p09 {
+      background: #FFFFFF;
+      padding: 28px 38px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .er-p09-top {
+      height: 452px;
+      display: grid;
+      grid-template-columns: 804px 1fr; /* 804x452 = exact 16:9 for scene_gallery_popup_v2.jpg! */
+      gap: 24px;
+    }
+    .er-ex-note {
+      background: #F7F6F2;
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .er-p09-bot {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr); /* each ~270x202 = exact 1.34 (4:3) for all 4 mockups! */
+      gap: 14px;
+      min-height: 0;
+    }
+    .er-merch-cell {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .er-merch-cell .img-fit { flex: 1; background: #F4F3EF; }
+
+    /* ===================================================================
+       CH.03 CNICE (P10–P13): SUNLIT FMCG EDITORIAL + MUSEUM CAMPAIGN POSTERS
+       =================================================================== */
+    .cn-p10 {
+      position: relative;
+      background: #E9F6F3;
+    }
+    .cn-p10-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 62% center;
+    }
+    .cn-p10-scrim {
+      position: absolute;
+      inset: 0;
+      width: 54%;
+      background: linear-gradient(90deg, rgba(244, 251, 249, 0.94) 0%, rgba(244, 251, 249, 0.78) 68%, rgba(244, 251, 249, 0) 100%);
+      z-index: 2;
+    }
+    .cn-p10-content {
+      position: relative;
+      z-index: 5;
+      width: 504px;
+      height: 100%;
+      padding: 40px 44px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cn-p10-inset {
+      width: 286px;
+      background: #FFFFFF;
+      padding: 10px;
+      box-shadow: 0 18px 42px rgba(14, 52, 62, 0.10);
+    }
+    .cn-p10-inset img {
+      width: 100%;
+      aspect-ratio: 6 / 5;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* P11: Staggered Editorial Magazine Spread */
+    .cn-p11 {
+      background: #FBFDFC;
+      padding: 32px 40px 36px;
+      display: grid;
+      grid-template-columns: 650px 1fr;
+      gap: 32px;
+    }
+    .cn-p11-left {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .cn-p11-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding-top: 24px;
+    }
+    .cn-spec-list {
+      border-top: 1px solid rgba(0, 166, 171, 0.24);
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cn-spec-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #415C68;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed rgba(0, 166, 171, 0.16);
+    }
+    .cn-spec-row strong {
+      font-size: 9px;
+      letter-spacing: 0.20em;
+      color: #009297;
+      text-transform: uppercase;
+    }
+
+    /* P12: Structural Innovations */
+    .cn-p12 {
+      background: #F2F9F7;
+      padding: 30px 40px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cn-p12-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 586px 1fr;
+      gap: 20px;
+      min-height: 0;
+    }
+    .cn-p12-rcol {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 18px;
+      min-height: 0;
+    }
+
+    /* P13: ART-DIRECTED COMMERCIAL CAMPAIGN KEY VISUAL POSTERS (Clean Light Gallery Wall!) */
+    .cn-p13 {
+      background: #F1F4F3;
+      color: var(--ink);
+      padding: 28px 38px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .cn-poster-trio {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      min-height: 0;
+    }
+    .cn-kv-wrap {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .cn-kv-poster {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(17, 36, 42, 0.12);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px 22px 18px;
+    }
+    .cn-kv-poster img.bg-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      z-index: 1;
+    }
+    .kv-layer {
+      position: relative;
+      z-index: 4;
+    }
+    .kv-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      padding-bottom: 8px;
+    }
+    .kv-display-cn {
+      font-family: 'EditorialSerif', serif;
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: 0.08em;
+      margin-top: 8px;
+    }
+    .kv-display-en {
+      font-family: "Georgia", serif;
+      font-style: italic;
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      margin-top: 4px;
+      opacity: 0.78;
+    }
+    .kv-vert-tag {
+      position: absolute;
+      right: 16px;
+      top: 52px;
+      z-index: 4;
+      writing-mode: vertical-rl;
+      font-size: 7.5px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      opacity: 0.54;
+    }
+    .kv-bot-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-top: 10px;
+      font-size: 7.5px;
+      font-weight: 600;
+      letter-spacing: 0.20em;
+      text-transform: uppercase;
+    }
+    .kv-barcode {
+      display: flex;
+      gap: 1.5px;
+      height: 16px;
+      align-items: stretch;
+      opacity: 0.65;
+    }
+    .kv-barcode span { display: block; background: currentColor; }
+
+    /* ===================================================================
+       CH.04 MUSE COMMERCIAL AIGC (P14–P17): SWISS LAB + DARKROOM CONTACT
+       =================================================================== */
+    .mu-p14 {
+      display: grid;
+      grid-template-columns: 432px 1fr;
+      background: #F3F2ED;
+    }
+    .mu-p14-left {
+      padding: 38px 38px 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid var(--hairline);
+    }
+    .mu-p14-right {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 12px;
+      padding: 16px;
+      background: #FFFFFF;
+    }
+    .mu-p14-rstack {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .mu-p15 {
+      background: #F3F2ED;
+      padding: 28px 38px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .mu-p15-body {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 530px 1fr;
+      gap: 22px;
+      min-height: 0;
+    }
+    .mu-pipe-col {
+      display: grid;
+      grid-template-rows: 1fr 44px 1fr 84px;
+      gap: 12px;
+      min-height: 0;
+    }
+    .mu-in-box {
+      background: #FFFFFF;
+      border: 1px solid rgba(17, 18, 22, 0.08);
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+    }
+    .mu-in-box img {
+      height: 124%;
+      width: auto;
+      object-fit: contain;
+      object-position: center bottom;
+      display: block;
+    }
+    .mu-arrow-bar {
+      background: #FFFFFF;
+      color: var(--ink);
+      border: 1px solid rgba(17, 18, 22, 0.10);
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .mu-p16 {
+      background: #FFFFFF;
+      padding: 28px 38px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .mu-p16-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 376px 376px 1fr;
+      gap: 16px;
+      min-height: 0;
+    }
+    .ba-seam {
+      position: absolute;
+      left: 0; right: 0; top: 50%;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.72);
+      z-index: 6;
+    }
+    .ba-tag {
+      position: absolute;
+      left: 14px;
+      z-index: 8;
+      padding: 3px 9px;
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #FFFFFF;
+    }
+    .ba-tag.top { top: 14px; background: rgba(229, 50, 75, 0.90); }
+    .ba-tag.bot { top: calc(50% + 14px); background: rgba(34, 48, 42, 0.86); }
+
+    /* P17: Clean Asymmetric Xiaohongshu Live Delivery Lookbook (NO Muse AI logo, NO black background!) */
+    .mu-p17 {
+      background: #F5F4F0;
+      color: var(--ink);
+      padding: 28px 38px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .mu-p17-stage {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 528px 1fr;
+      gap: 20px;
+      min-height: 0;
+    }
+    .mu-p17-hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 0;
+    }
+    .mu-p17-hero .hero-box {
+      width: 100%;
+      height: 704px; /* exact 3:4 (528x704) for feed_window.jpg! */
+      overflow: hidden;
+      background: #EAE8E1;
+      box-shadow: 0 16px 36px rgba(17, 18, 22, 0.08);
+    }
+    .mu-p17-hero .hero-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .mu-p17-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 18px;
+      min-height: 0;
+    }
+    .mu-p17-tile {
+      overflow: hidden;
+      background: #EAE8E1;
+      box-shadow: 0 12px 28px rgba(17, 18, 22, 0.06);
+      position: relative;
+    }
+    .mu-p17-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .mu-p17-info {
+      background: #FFFFFF;
+      border: 1px solid rgba(17, 18, 22, 0.08);
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* ===================================================================
+       CH.05 PINEAPPLE TVC (P18–P21): LUMINOUS TROPICAL PACKAGING & STORYBOARD
+       =================================================================== */
+    .tv-p18 { background: #F7F1D2; }
+    .tv-p18-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 64% center;
+    }
+    .tv-p18-scrim {
+      position: absolute;
+      inset: 0;
+      width: 54%;
+      background: linear-gradient(90deg, rgba(252, 248, 224, 0.90) 0%, rgba(252, 248, 224, 0.68) 64%, rgba(252, 248, 224, 0) 100%);
+      z-index: 2;
+    }
+    .cin-rail-top, .cin-rail-bot {
+      position: absolute;
+      left: 0; right: 0;
+      height: 44px;
+      background: transparent;
+      color: rgba(25, 35, 27, 0.62);
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 44px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    .cin-rail-top { top: 8px; }
+    .cin-rail-bot { bottom: 6px; }
+
+    /* P19: Industrial Bottle Re-Direction (Hero Bottle Master Anchor) */
+    .tv-p19 {
+      background: #FAF8F0;
+      padding: 28px 38px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .tv-p19-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 446px 356px 1fr;
+      gap: 18px;
+      min-height: 0;
+    }
+
+    /* P20: 6-Shot Consistent Bottle Storyboard (Light Sunlit Studio Board, 0 Black Bars!) */
+    .tv-p20 {
+      background: #FAF8F0;
+      color: var(--ink);
+      padding: 26px 36px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .sb-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: 16px;
+      min-height: 0;
+    }
+    .sb-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(25, 35, 27, 0.09);
+      box-shadow: 0 10px 24px rgba(25, 35, 27, 0.05);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .sb-top {
+      padding: 7px 12px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.20em;
+      border-bottom: 1px solid rgba(25, 35, 27, 0.08);
+    }
+    .sb-frame {
+      height: 222px;
+      background: #F4EFE0;
+      padding: 0;
+      overflow: hidden;
+    }
+    .sb-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .sb-body {
+      flex: 1;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    /* P21: Final Commercial Film Screening & Light Architectural Timeline */
+    .tv-p21 {
+      background: #FAF8F0;
+      padding: 28px 38px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .tv-p21-top {
+      height: 320px;
+      display: grid;
+      grid-template-columns: 764px 1fr;
+      gap: 18px;
+      min-height: 0;
+    }
+    .tv-screen-hero {
+      position: relative;
+      display: block;
+      width: 764px;
+      height: 320px; /* exact 2.39:1 matching 1920x804 borderless endcard */
+      overflow: hidden;
+      background: #F4EFE0;
+      box-shadow: 0 14px 36px rgba(25, 35, 27, 0.08);
+    }
+    .tv-screen-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .tv-play-mark {
+      position: absolute;
+      right: 16px;
+      bottom: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(25, 35, 27, 0.10);
+      box-shadow: 0 6px 18px rgba(25, 35, 27, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tv-play-mark::after {
+      content: "";
+      display: block;
+      margin-left: 2px;
+      width: 0;
+      height: 0;
+      border-top: 5.5px solid transparent;
+      border-bottom: 5.5px solid transparent;
+      border-left: 9px solid #19231B;
+    }
+    .tv-qr-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(25, 35, 27, 0.10);
+      border-top: 3px solid #E5B930;
+      box-shadow: 0 12px 28px rgba(25, 35, 27, 0.05);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+    }
+    .tv-qr-card img {
+      width: 146px;
+      height: 146px;
+      padding: 6px;
+      background: #FFFFFF;
+      border: 1px solid rgba(25, 35, 27, 0.08);
+      display: block;
+    }
+    .tv-p21-mid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .tv-motion-tile {
+      display: flex;
+      flex-direction: column;
+    }
+    .tv-motion-tile .img-fit {
+      height: 232px; /* 553x232 = exact 2.38:1 matching 1920x804 rendered motion frame */
+      background: #F4EFE0;
+    }
+    .tl-tracks {
+      display: grid;
+      grid-template-columns: 2fr 1.5fr 2.5fr 3.5fr 2.25fr 3.25fr;
+      gap: 8px;
+    }
+    .tl-seg {
+      background: #FAF8F0;
+      border: 1px solid rgba(25, 35, 27, 0.08);
+      border-top: 3px solid #E5B930;
+      padding: 9px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .tl-seg.green { border-top-color: #529657; }
+
+    /* ===================================================================
+       P22: CONTEMPORARY LIGHT GALLERY COLOPHON (Bookends P01 Cover!)
+       =================================================================== */
+    .neo-close {
+      background: var(--alabaster);
+      color: var(--ink);
+      padding: 42px 48px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cl-mid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .cl-title {
+      font-family: 'EditorialSans', sans-serif;
+      font-size: 62px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      line-height: 1.12;
+      margin: 14px 0 18px;
+      color: var(--ink);
+    }
+    .cl-sub {
+      font-size: 13.5px;
+      line-height: 1.9;
+      color: #5C6068;
+      max-width: 500px;
+    }
+    .cl-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(17, 18, 22, 0.10);
+      box-shadow: 0 16px 40px rgba(17, 18, 22, 0.06);
+      padding: 28px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .cl-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(17, 18, 22, 0.08);
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .cl-row .k {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: var(--vermilion);
+      text-transform: uppercase;
+    }
+
+    /* Section minimal header (only used sparingly where structural context helps) */
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .sec-head.dark { border-bottom-color: var(--hairline-dark); }
+    .sec-head .left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .sec-head .idx {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    .sec-head .t {
+      font-family: 'EditorialSerif', serif;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: 0.10em;
+    }
+    .sec-head .en {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      opacity: 0.50;
+      text-transform: uppercase;
+    }
+
+    /* =====================================================================
+       EXACT ZERO-SPLIT FULL-BLEED PRINT / PDF PAGINATION (0 BLACK BORDER!)
+       ===================================================================== */
+    @page {
+      size: 1200px 896px;
+      margin: 0;
+    }
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      html, body {
+        background: #FFFFFF !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 1200px !important;
+        display: block !important;
+      }
+      .float-nav { display: none !important; }
+      .portfolio-stream {
+        width: 1200px !important;
+        gap: 0 !important;
+        display: block !important;
+      }
+      .print-page {
+        width: 1200px !important;
+        height: 896px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: transparent !important;
+        break-after: page !important;
+        page-break-after: always !important;
+        break-inside: avoid !important;
+        overflow: hidden !important;
+        display: block !important;
+      }
+      .board {
+        box-shadow: none !important;
+      }
+      .print-page:last-child {
+        break-after: auto !important;
+        page-break-after: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="float-nav">
+    <button onclick="document.getElementById('p01').scrollIntoView({behavior:'smooth'})">封面</button>
+    <button onclick="document.getElementById('p02').scrollIntoView({behavior:'smooth'})">01 溯星</button>
+    <button onclick="document.getElementById('p06').scrollIntoView({behavior:'smooth'})">02 二二</button>
+    <button onclick="document.getElementById('p10').scrollIntoView({behavior:'smooth'})">03 纳爱斯</button>
+    <button onclick="document.getElementById('p14').scrollIntoView({behavior:'smooth'})">04 效果图优化</button>
+    <button onclick="document.getElementById('p18').scrollIntoView({behavior:'smooth'})">05 菠萝汁TVC</button>
+    <button class="primary" onclick="window.print()">导出 22 页 PDF</button>
+  </div>
+
+  <main class="portfolio-stream">
+    <!-- ==================== P01: CONTEMPORARY NEO-EDITORIAL COVER ==================== -->
+    <div class="print-page" id="p01">
+      <section class="board neo-cover">
+        <div class="nc-top">
+          <span class="brand-dot"><i class="dot"></i> ZHOU XIAOKANG // PORTFOLIO</span>
+          <span>SELECTED WORKS 2023 — 2026 · VOL. 01—05</span>
+        </div>
+
+        <div class="nc-head">
+          <div class="nc-title-wrap">
+            <span class="nc-super">VISUAL COMMUNICATION × COMMERCIAL AIGC × PRODUCT</span>
+            <div class="nc-h1-row">
+              <h1 class="nc-h1">周萧康</h1>
+              <span class="nc-h1-sub">作品集</span>
+            </div>
+          </div>
+
+          <div class="nc-meta-right">
+            <div class="nc-disciplines">
+              <span class="nc-chip">Product UI</span>
+              <span class="nc-chip">Original IP</span>
+              <span class="nc-chip">Packaging</span>
+              <span class="nc-chip">Commercial AIGC</span>
+              <span class="nc-chip">TVC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Staggered Asymmetric 5-Chapter Visual Index -->
+        <div class="nc-gallery">
+          <div class="nc-spec nc-s1">
+            <div class="nc-spec-frame"><img src="../../assets/suxing/scene_02_hand_today.webp" alt="溯星 App" /></div>
+            <div class="nc-spec-meta"><span class="idx">01</span><span class="nm">溯星 App</span></div>
+          </div>
+
+          <div class="nc-spec nc-s2">
+            <div class="nc-spec-frame"><img src="../../assets/erer/art_hero_drifting.webp" alt="二二 IP" /></div>
+            <div class="nc-spec-meta"><span class="idx">02</span><span class="nm">二二 ERER</span></div>
+          </div>
+
+          <div class="nc-spec nc-s3">
+            <div class="nc-spec-frame"><img src="../../assets/cnice/poster_v5_botanical.webp" alt="纳爱斯包装" /></div>
+            <div class="nc-spec-meta"><span class="idx">03</span><span class="nm">纳爱斯</span></div>
+          </div>
+
+          <div class="nc-spec nc-s4">
+            <div class="nc-spec-frame"><img src="../../assets/muse/ice_hero_wet.webp" alt="产品效果图制作与优化" /></div>
+            <div class="nc-spec-meta"><span class="idx">04</span><span class="nm">产品效果图优化</span></div>
+          </div>
+
+          <div class="nc-spec nc-s5">
+            <div class="nc-spec-frame"><img src="../../assets/tvc/bottle_golden_v3.webp" alt="青春方程式 TVC" /></div>
+            <div class="nc-spec-meta"><span class="idx">05</span><span class="nm">青春方程式</span></div>
+          </div>
+        </div>
+
+        <div class="nc-foot">
+          <span><strong>EMAIL</strong> 2428215638@QQ.COM</span>
+          <span><strong>GITHUB</strong> KK-MADE &nbsp;·&nbsp; 01 / 22</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== P02: CH.01 SUXING OPENER ==================== -->
+    <div class="print-page" id="p02">
+      <section class="board sx-p02">
+        <div class="sx-p02-left">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+            <span class="sx-big-idx">01</span>
+            <span style="font-size:9px; font-weight:700; letter-spacing:0.24em; color:var(--suxing-bronze); text-transform:uppercase; padding-top:8px;">INDEPENDENT APP<br/>UI / UX &amp; CODE</span>
+          </div>
+
+          <div>
+            <h2 class="sx-h1">溯星</h2>
+            <div class="sx-sub">suxing-focus</div>
+            <p class="sx-desc">
+              独立设计与开发的离线手绘专注 App。无账号、无社交打扰，保留纸面质感、随专注成长的小树与五首离线白噪音。
+            </p>
+          </div>
+
+          <a class="github-card" href="https://github.com/kk-made/suxing-focus" target="_blank">
+            <img src="../../assets/qr_suxing_github.png" alt="扫码访问溯星 GitHub 开源仓库" />
+            <div style="display:flex; flex-direction:column; gap:5px;">
+              <span style="font-size:8.5px; font-weight:700; letter-spacing:0.22em; color:var(--suxing-bronze);">GITHUB · OPEN SOURCE</span>
+              <span style="font-size:13.5px; font-weight:600; color:#24211D;">源码与 Android APK v1.0.3</span>
+              <span style="font-size:10.5px; color:var(--suxing-bronze); text-decoration:underline;">github.com/kk-made/suxing-focus</span>
+              <span style="font-size:9.5px; color:#7A7062;">Vue 3 · TypeScript · MIT</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="img-fit">
+          <img src="../../assets/suxing/scene_01_day_splash.webp" alt="溯星 App 纸感启动封面" />
+        </div>
+        <span class="folio">02 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P03: CH.01 DAY / NIGHT POLARITY ==================== -->
+    <div class="print-page" id="p03">
+      <section class="board sx-p03">
+        <div class="sx-day-pane">
+          <div class="sx-pane-top">
+            <h3>白昼模式</h3>
+            <span>DAYLIGHT</span>
+          </div>
+
+          <div class="sx-split-body">
+            <div class="sx-hand-portrait">
+              <img src="../../assets/suxing/scene_02_hand_today.webp" alt="白昼手持今日页面" />
+            </div>
+            <div class="sx-stagger-phones">
+              <div class="sx-phone"><img src="../../assets/suxing/03-splash-cover.png" alt="启动页" /></div>
+              <div class="sx-phone offset-dn"><img src="../../assets/suxing/06-focus-running.png" alt="专注计时" /></div>
+            </div>
+          </div>
+
+          <div class="sx-wide-strip" style="height:254px;">
+            <img src="../../assets/suxing/scene_04_day_focus.webp" alt="手工纸面与专注计时场景" />
+          </div>
+        </div>
+
+        <div class="sx-night-pane">
+          <div class="sx-pane-top">
+            <h3>夜航模式</h3>
+            <span>NIGHT</span>
+          </div>
+
+          <div class="sx-wide-strip" style="height:254px;">
+            <img src="../../assets/suxing/scene_03_night_dark.webp" alt="深夜石板桌面专注场景" />
+          </div>
+
+          <div class="sx-split-body">
+            <div class="sx-stagger-phones">
+              <div class="sx-phone"><img src="../../assets/suxing/15-dark-today.png" alt="深色今日" /></div>
+              <div class="sx-phone offset-dn"><img src="../../assets/suxing/17-dark-achievement-book.png" alt="深色成就绘本" /></div>
+            </div>
+            <div class="sx-hand-portrait" style="background:#1F1D1A;">
+              <img src="../../assets/suxing/scene_07_dark_hand_stats.webp" alt="深色手持统计页面" />
+            </div>
+          </div>
+        </div>
+        <span class="folio light">03 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P04: CH.01 STAGGERED PRODUCT ARCHITECTURE ==================== -->
+    <div class="print-page" id="p04">
+      <section class="board sx-p04">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--suxing-bronze);">01 / SUXING</span><span class="t">核心界面</span></div>
+          <span class="en">PRODUCT SCREENS</span>
+        </div>
+
+        <div class="sx-choreo">
+          <div class="sx-ch-col up">
+            <div class="frame"><img src="../../assets/suxing/04-today.png" alt="今日" /></div>
+            <span class="lbl">今日</span>
+          </div>
+          <div class="sx-ch-col dn">
+            <div class="frame"><img src="../../assets/suxing/05-today-schedule-sheet.png" alt="排期" /></div>
+            <span class="lbl">排期</span>
+          </div>
+          <div class="sx-ch-col up">
+            <div class="frame"><img src="../../assets/suxing/08-goals.png" alt="目标" /></div>
+            <span class="lbl">目标</span>
+          </div>
+          <div class="sx-ch-col dn">
+            <div class="frame"><img src="../../assets/suxing/11-stats.png" alt="统计" /></div>
+            <span class="lbl">统计</span>
+          </div>
+          <div class="sx-ch-col up">
+            <div class="frame"><img src="../../assets/suxing/12-achievement-book.png" alt="成就" /></div>
+            <span class="lbl">成就</span>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; padding-top:16px; border-top:1px solid rgba(36,33,29,0.12); font-size:11px; color:#595247; letter-spacing:0.08em;">
+          <span>22 笔逐笔字标动效</span>
+          <span>手绘 SVG 纸感组件</span>
+          <span>5 首离线白噪音</span>
+          <span>本地存储 · 开源可安装</span>
+        </div>
+        <span class="folio">04 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P05: CH.01 USAGE SCENE & BRAND EXTENSIONS ==================== -->
+    <div class="print-page" id="p05">
+      <section class="board sx-p05">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--suxing-bronze);">01 / SUXING</span><span class="t">使用场景与周边延展</span></div>
+          <span class="en">SOUNDTRACK VINYL · DESK FOCUS · STATIONERY</span>
+        </div>
+
+        <div class="sx-obj-stage">
+          <div class="sx-obj-tile">
+            <div class="img-fit">
+              <img src="../../assets/suxing/ext_vinyl_v3.webp" alt="溯星离线白噪音原声黑胶唱片" />
+            </div>
+            <div class="cap-line"><span class="cn">离线白噪音 · 原声黑胶</span><span>SOUNDTRACK VINYL</span></div>
+          </div>
+
+          <div class="sx-obj-right">
+            <div class="sx-obj-tile">
+              <div class="img-fit">
+                <img src="../../assets/suxing/scene_05_desk_focus.webp" alt="溯星书桌专注真机场景" />
+              </div>
+              <div class="cap-line"><span class="cn">书桌专注场景</span><span>FOCUS SCENE</span></div>
+            </div>
+            <div class="sx-obj-tile">
+              <div class="img-fit">
+                <img src="../../assets/suxing/ext_stationery.webp" alt="溯星纸品卡片与手绘贴纸" />
+              </div>
+              <div class="cap-line"><span class="cn">纸品卡片与贴纸</span><span>STATIONERY</span></div>
+            </div>
+          </div>
+        </div>
+        <span class="folio">05 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P06: CH.02 ERER ART MONOGRAPH COVER ==================== -->
+    <div class="print-page" id="p06">
+      <section class="board er-p06">
+        <div>
+          <div class="er-hero-mat">
+            <img src="../../assets/erer/art_hero_drifting.webp" alt="二二主视觉" />
+          </div>
+        </div>
+
+        <div class="er-cover-col">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span style="font-size:10px; font-weight:700; letter-spacing:0.26em; color:var(--erer-indigo);">02 / ORIGINAL IP</span>
+            <span style="font-size:9px; letter-spacing:0.20em; color:#7E8D9E;">ERER</span>
+          </div>
+
+          <div>
+            <div class="er-title">二二</div>
+            <div style="font-family:Georgia,serif; font-style:italic; font-size:16.5px; color:#6E7E90; margin:10px 0 22px;">ERER</div>
+            <p style="font-size:13px; line-height:1.9; color:#455362;">
+              以岩彩绀青与箔金绘制的原创角色绘本《二二》，共 39 页。围绕银发猫耳少女与小白猫，延伸至绘本装帧、插画与生活周边。
+            </p>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:11px; color:#4C5C6E;">
+              <div><strong style="display:block; font-size:8.5px; letter-spacing:0.20em; color:var(--erer-indigo); margin-bottom:2px;">FORMAT</strong>39 页蝴蝶装绘本</div>
+              <div><strong style="display:block; font-size:8.5px; letter-spacing:0.20em; color:var(--erer-indigo); margin-bottom:2px;">SCOPE</strong>IP / 装帧 / 周边</div>
+            </div>
+            <div class="er-swatches">
+              <span class="er-sw"><i style="background:#23466E;"></i>#23466E</span>
+              <span class="er-sw"><i style="background:#C8A559;"></i>#C8A559</span>
+              <span class="er-sw"><i style="background:#FAF8F3;"></i>#FAF8F3</span>
+            </div>
+          </div>
+        </div>
+        <span class="folio">06 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P07: CH.02 CHARACTER SHEET (100% UNCROPPED!) ==================== -->
+    <div class="print-page" id="p07">
+      <section class="board er-p07">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--erer-indigo);">02 / ERER</span><span class="t">角色设定</span></div>
+          <span class="en">CHARACTER SHEET</span>
+        </div>
+
+        <div class="er-p07-top img-contain">
+          <img src="../../assets/erer/spec_turnaround.webp" alt="二二角色三视图" />
+        </div>
+
+        <div class="er-p07-bot">
+          <div class="er-fish-mount">
+            <img src="../../assets/erer/art_fish_hero.webp" alt="二二完整立绘" />
+          </div>
+
+          <div class="img-contain" style="background:#F6F7FA; padding:18px;">
+            <img src="../../assets/erer/pose_reading.webp" alt="二二姿态设定" />
+          </div>
+
+          <div class="er-cat-col">
+            <div class="img-contain" style="background:#FAF6EE; padding:20px;">
+              <img src="../../assets/erer/cutout_cat_sit_clean.png" alt="小白猫角色" />
+            </div>
+            <div class="img-contain" style="background:#F7F8FA; padding:8px 12px; border:1px solid rgba(35,70,110,0.08);">
+              <img src="../../assets/erer/spec_pupils.webp" alt="猫瞳细部" />
+            </div>
+          </div>
+        </div>
+        <span class="folio">07 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P08: CH.02 STORYBOOK & FULL VERTICAL PLATES (ZERO CROP!) ==================== -->
+    <div class="print-page" id="p08">
+      <section class="board er-p08">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--erer-indigo);">02 / ERER</span><span class="t">绘本与插画</span></div>
+          <span class="en">STORYBOOK &amp; PLATES</span>
+        </div>
+
+        <div class="er-p08-stage">
+          <div class="er-p08-top">
+            <div class="er-book-box">
+              <img src="../../assets/erer/scene_01_butterfly_book.webp" alt="180度平摊蝴蝶装绘本" />
+            </div>
+            <div class="er-card-box">
+              <img src="../../assets/erer/scene_03_postcards_flatlay.webp" alt="明信片与贴纸套组" />
+            </div>
+          </div>
+
+          <div class="er-p08-bot">
+            <div class="er-plate-card">
+              <img src="../../assets/erer/art_poster_lantern.webp" alt="暖金提灯插画" />
+            </div>
+            <div class="er-plate-card">
+              <img src="../../assets/erer/art_amber_ribbon.webp" alt="琥珀丝带插画" />
+            </div>
+            <div class="er-plate-card">
+              <img src="../../assets/erer/art_cream_tower.webp" alt="奶油塔插画" />
+            </div>
+          </div>
+        </div>
+        <span class="folio">08 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P09: CH.02 GALLERY POP-UP & COLLECTIBLE MERCH MOCKUPS ==================== -->
+    <div class="print-page" id="p09">
+      <section class="board er-p09">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--erer-indigo);">02 / ERER</span><span class="t">快闪空间与周边</span></div>
+          <span class="en">EXHIBITION &amp; MERCH</span>
+        </div>
+
+        <div class="er-p09-top">
+          <div class="img-fit" style="background:#F2EFEA;">
+            <img src="../../assets/erer/scene_gallery_popup_v2.webp" alt="二二画廊快闪空间样机" />
+          </div>
+
+          <div class="er-ex-note">
+            <div>
+              <span style="font-size:8.5px; font-weight:700; letter-spacing:0.24em; color:var(--erer-indigo);">POP-UP SPACE</span>
+              <h3 style="font-family:'EditorialSerif',serif; font-size:24px; font-weight:500; line-height:1.4; color:var(--ink); margin:10px 0 12px;">画廊快闪<br/>与生活衍生</h3>
+              <p style="font-size:12px; line-height:1.85; color:#525F6E;">
+                将绘本中的蓝金画面延展至快闪展陈、立体立牌与日常织物配件。
+              </p>
+            </div>
+            <div style="border-top:1px solid rgba(35,70,110,0.14); padding-top:14px; font-size:11px; color:#5A6979; line-height:2;">
+              01 原作装裱与展柜<br/>
+              02 亚克力立牌<br/>
+              03 帆布托特包<br/>
+              04 手机壳与茶饮联名
+            </div>
+          </div>
+        </div>
+
+        <div class="er-p09-bot">
+          <div class="er-merch-cell"><div class="img-fit"><img src="../../assets/erer/scene_07_merch_render.webp" alt="亚克力摆台与立牌" /></div></div>
+          <div class="er-merch-cell"><div class="img-fit"><img src="../../assets/erer/scene_08_tote_art.webp" alt="帆布托特包" /></div></div>
+          <div class="er-merch-cell"><div class="img-fit"><img src="../../assets/erer/scene_09_cases_art.webp" alt="手机壳" /></div></div>
+          <div class="er-merch-cell"><div class="img-fit"><img src="../../assets/erer/scene_10_cafe_art.webp" alt="茶饮联名" /></div></div>
+        </div>
+        <span class="folio">09 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P10: CH.03 CNICE FULL-BLEED EDITORIAL COVER ==================== -->
+    <div class="print-page" id="p10">
+      <section class="board cn-p10">
+        <img class="cn-p10-bg" src="../../assets/cnice/v3_hero_editorial.webp" alt="纳爱斯口腔美学包装阳光主视觉" />
+        <div class="cn-p10-scrim"></div>
+
+        <div class="cn-p10-content">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <img src="../../assets/cnice/logo_cnice.webp" alt="CNICE 纳爱斯" style="height:26px; width:auto;" />
+            <span style="font-size:9px; font-weight:700; letter-spacing:0.24em; color:#009297;">CH.03 // FMCG PACKAGING</span>
+          </div>
+
+          <div>
+            <h2 style="font-family:'EditorialSerif',serif; font-size:52px; font-weight:500; line-height:1.14; letter-spacing:0.08em; color:#133242; margin-bottom:14px;">纳爱斯<br/>包装升级</h2>
+            <p style="font-size:13px; line-height:1.85; color:#385563; max-width:360px;">
+              围绕「星际亮白」「植萃护龈」「薄荷星球」三条产品线，重做牙膏视觉与包装结构。
+            </p>
+          </div>
+
+          <div>
+            <div class="cn-p10-inset">
+              <img src="../../assets/cnice/v5_cnice_3tubes.webp" alt="纳爱斯三大系列三支装" />
+            </div>
+          </div>
+        </div>
+        <span class="folio">10 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P11: CH.03 STAGGERED EDITORIAL SPREAD ==================== -->
+    <div class="print-page" id="p11">
+      <section class="board cn-p11">
+        <div class="cn-p11-left">
+          <div class="img-fit" style="flex:1; background:#EAF5F2;">
+            <img src="../../assets/cnice/v3_bathroom_lifestyle.webp" alt="晨间洗漱台场景" />
+          </div>
+        </div>
+
+        <div class="cn-p11-right">
+          <div>
+            <span style="font-size:9.5px; font-weight:700; letter-spacing:0.24em; color:#009297;">03 / CNICE</span>
+            <h3 style="font-family:'EditorialSerif',serif; font-size:30px; font-weight:500; line-height:1.34; letter-spacing:0.06em; color:#143344; margin:10px 0 12px;">材质与印艺</h3>
+            <p style="font-size:12.5px; line-height:1.85; color:#4A6470;">
+              用无涂布棉纸与哑光专色替代传统高光覆膜，呈现清爽的日化包装质感。
+            </p>
+          </div>
+
+          <div>
+            <div class="img-fit" style="height:360px; background:#EAF5F2; margin-bottom:20px;">
+              <img src="../../assets/cnice/v3_paper_craft_flatlay.webp" alt="特种纸与印刷细节" />
+            </div>
+
+            <div class="cn-spec-list">
+              <div class="cn-spec-row"><strong>纸张</strong><span>350g 无涂布暖白棉纸</span></div>
+              <div class="cn-spec-row"><strong>工艺</strong><span>局部 UV 凸印 · 哑光薄荷专色</span></div>
+              <div class="cn-spec-row" style="border-bottom:none;"><strong>互动</strong><span>微胶囊摩擦留香涂层</span></div>
+            </div>
+          </div>
+        </div>
+        <span class="folio">11 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P12: CH.03 BOTANICAL & STRUCTURAL INNOVATION ==================== -->
+    <div class="print-page" id="p12">
+      <section class="board cn-p12">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:#009297;">03 / CNICE</span><span class="t">包装结构延展</span></div>
+          <span class="en">PACKAGING STRUCTURE</span>
+        </div>
+
+        <div class="cn-p12-grid">
+          <div style="display:flex; flex-direction:column; min-height:0;">
+            <div class="img-fit" style="flex:1;"><img src="../../assets/cnice/v5_gum_care_editorial.webp" alt="植萃护龈" /></div>
+            <div class="cap-line"><span class="cn">植萃护龈</span><span>GUM CARE</span></div>
+          </div>
+
+          <div class="cn-p12-rcol">
+            <div style="display:flex; flex-direction:column; min-height:0;">
+              <div class="img-fit" style="flex:1;"><img src="../../assets/cnice/v2_capsule_sleek.webp" alt="便携牙膏胶囊" /></div>
+              <div class="cap-line"><span class="cn">差旅便携胶囊</span><span>CAPSULE</span></div>
+            </div>
+            <div style="display:flex; flex-direction:column; min-height:0;">
+              <div class="img-fit" style="flex:1;"><img src="../../assets/cnice/v3_scent_cube_lifestyle.webp" alt="薄荷星球礼盒" /></div>
+              <div class="cap-line"><span class="cn">薄荷星球</span><span>MINT CUBE</span></div>
+            </div>
+          </div>
+        </div>
+        <span class="folio">12 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P13: CH.03 ART-DIRECTED COMMERCIAL CAMPAIGN POSTERS ==================== -->
+    <div class="print-page" id="p13">
+      <section class="board cn-p13">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:#009297;">03 / CNICE</span><span class="t">品牌海报系列</span></div>
+          <span class="en">CAMPAIGN POSTERS</span>
+        </div>
+
+        <div class="cn-poster-trio">
+          <!-- POSTER 01: STARRY WHITENING -->
+          <div class="cn-kv-wrap">
+            <div class="cn-kv-poster" style="background:#071326; color:#FFFFFF;">
+              <img class="bg-art" src="../../assets/cnice/poster_v4_starry.webp" alt="星际亮白海报" />
+              <div class="kv-layer">
+                <div class="kv-top-bar" style="border-bottom:1px solid rgba(255,255,255,0.22);">
+                  <span>CNICE // 01</span>
+                  <span style="color:#6BE7EA;">STARRY WHITENING</span>
+                </div>
+                <div class="kv-display-cn">星际<br/>焕白</div>
+              </div>
+              <div class="kv-vert-tag">2026</div>
+              <div class="kv-layer kv-bot-bar" style="border-top:1px solid rgba(255,255,255,0.20);">
+                <span>CNICE ORAL CARE</span>
+                <div class="kv-barcode"><span style="width:2px"></span><span style="width:1px"></span><span style="width:3px"></span><span style="width:1px"></span><span style="width:2px"></span><span style="width:1px"></span><span style="width:2.5px"></span><span style="width:1px"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 02: BOTANICAL GUM CARE -->
+          <div class="cn-kv-wrap">
+            <div class="cn-kv-poster" style="background:#ECEAE2; color:#153642;">
+              <img class="bg-art" src="../../assets/cnice/poster_v5_botanical.webp" alt="植萃护龈海报" />
+              <div class="kv-layer">
+                <div class="kv-top-bar" style="border-bottom:1px solid rgba(21,54,66,0.18);">
+                  <span>CNICE // 02</span>
+                  <span style="color:#008E86;">BOTANICAL CARE</span>
+                </div>
+                <div class="kv-display-cn">护龈，<br/>看得到</div>
+              </div>
+              <div class="kv-vert-tag">2026</div>
+              <div class="kv-layer kv-bot-bar" style="border-top:1px solid rgba(21,54,66,0.18); color:#153642;">
+                <span>CNICE ORAL CARE</span>
+                <div class="kv-barcode"><span style="width:2px"></span><span style="width:1px"></span><span style="width:2px"></span><span style="width:3px"></span><span style="width:1px"></span><span style="width:2px"></span><span style="width:1px"></span><span style="width:2px"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 03: MINT PLANET SCENT CUBE -->
+          <div class="cn-kv-wrap">
+            <div class="cn-kv-poster" style="background:#D8EAF2; color:#132F44;">
+              <img class="bg-art" src="../../assets/cnice/poster_v4_mintcube.webp" alt="薄荷星球海报" />
+              <div class="kv-layer">
+                <div class="kv-top-bar" style="border-bottom:1px solid rgba(19,47,68,0.18);">
+                  <span>CNICE // 03</span>
+                  <span style="color:#D8635A;">MINT PLANET</span>
+                </div>
+                <div class="kv-display-cn">薄荷<br/>星球</div>
+              </div>
+              <div class="kv-vert-tag">2026</div>
+              <div class="kv-layer kv-bot-bar" style="border-top:1px solid rgba(19,47,68,0.18); color:#132F44;">
+                <span>CNICE ORAL CARE</span>
+                <div class="kv-barcode"><span style="width:1.5px"></span><span style="width:3px"></span><span style="width:1px"></span><span style="width:2px"></span><span style="width:1px"></span><span style="width:2.5px"></span><span style="width:1px"></span><span style="width:2px"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="folio">13 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P14: CH.04 MUSE COVER & ICE ALCHEMY ==================== -->
+    <div class="print-page" id="p14">
+      <section class="board mu-p14">
+        <div class="mu-p14-left">
+          <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:14px; border-bottom:1px solid var(--hairline);">
+            <span style="font-size:9.5px; font-weight:700; letter-spacing:0.22em; color:var(--vermilion);">04 / PRODUCT VISUALIZATION</span>
+            <span style="font-size:9px; color:var(--muted); letter-spacing:0.18em;">COMMERCIAL</span>
+          </div>
+
+          <div>
+            <h2 style="font-family:'EditorialSerif',serif; font-size:40px; font-weight:600; line-height:1.22; letter-spacing:0.05em; margin-bottom:14px;">商业产品<br/>效果图制作与优化</h2>
+            <p style="font-size:13px; line-height:1.85; color:#45484F;">
+              服务启初等母婴消费品牌的小红书投放视觉。完成冰感材质合成、手持实景融图与前后肤质对照，保持瓶身文字清晰不变形。
+            </p>
+          </div>
+
+          <div style="border-top:1px solid var(--hairline); padding-top:16px; display:flex; flex-direction:column; gap:8px; font-size:11.5px; color:#383B40;">
+            <div><strong style="color:var(--vermilion); margin-right:8px;">01</strong>青蒿冰感材质</div>
+            <div><strong style="color:var(--vermilion); margin-right:8px;">02</strong>手持场景融图</div>
+            <div><strong style="color:var(--vermilion); margin-right:8px;">03</strong>肤质前后对照</div>
+            <div><strong style="color:var(--vermilion); margin-right:8px;">04</strong>小红书实投样本</div>
+          </div>
+        </div>
+
+        <div class="mu-p14-right">
+          <div class="img-fit">
+            <img src="../../assets/muse/ice_hero_wet.webp" alt="青蒿冰雕手持主图" />
+          </div>
+          <div class="mu-p14-rstack">
+            <div class="img-fit">
+              <img src="../../assets/muse/ice_green_hand.webp" alt="青蒿碎冰手持图" />
+            </div>
+            <div class="img-fit">
+              <img src="../../assets/muse/ice_clear_creek_clean.webp" alt="溪石透光冰雕瓶" />
+            </div>
+          </div>
+        </div>
+        <span class="folio">14 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P15: CH.04 ZERO-AI UGC PIPELINE ==================== -->
+    <div class="print-page" id="p15">
+      <section class="board mu-p15">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--vermilion);">04 / VISUAL</span><span class="t">手持场景融图</span></div>
+          <span class="en">SCENE FUSION</span>
+        </div>
+
+        <div class="mu-p15-body">
+          <div class="mu-pipe-col">
+            <div class="mu-in-box">
+              <img src="../../assets/muse/cutout_hand_duo.webp" alt="手持抠图输入A" />
+            </div>
+            <div class="mu-arrow-bar">
+              <span>实拍抠图</span>
+              <span style="color:var(--vermilion);">实景融图 →</span>
+            </div>
+            <div class="mu-in-box">
+              <img src="../../assets/muse/cutout_hand_blue.webp" alt="手持抠图输入B" style="height:130%;" />
+            </div>
+            <div style="background:#FFFFFF; border:1px solid rgba(17,18,22,0.08); padding:13px 18px; display:flex; align-items:center; justify-content:space-between;">
+              <span style="font-size:9px; font-weight:700; letter-spacing:0.18em; color:var(--vermilion);">NEWPAGE · GIVING · SONGDA · DEXTER</span>
+              <span style="font-size:11px; color:var(--muted);">四品牌实投</span>
+            </div>
+          </div>
+
+          <div class="img-fit"><img src="../../assets/muse/ugc_4brands_clean.webp" alt="四品牌手持融图成品" /></div>
+        </div>
+        <span class="folio">15 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P16: CH.04 FACIAL ID & SKIN-STATE LAB ==================== -->
+    <div class="print-page" id="p16">
+      <section class="board mu-p16">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--vermilion);">04 / VISUAL</span><span class="t">角色一致与肤质对照</span></div>
+          <span class="en">FACIAL CONSISTENCY</span>
+        </div>
+
+        <div class="mu-p16-grid">
+          <div class="img-fit">
+            <span class="ba-tag top">BEFORE</span>
+            <div class="ba-seam"></div>
+            <span class="ba-tag bot">AFTER</span>
+            <img src="../../assets/muse/ba_girl_clean.webp" alt="女童肤质前后对比" />
+          </div>
+
+          <div class="img-fit">
+            <span class="ba-tag top">BEFORE</span>
+            <div class="ba-seam"></div>
+            <span class="ba-tag bot">AFTER</span>
+            <img src="../../assets/muse/ba_boy_clean.webp" alt="男童肤质前后对比" />
+          </div>
+
+          <div style="display:grid; grid-template-rows:1fr 1fr; gap:16px; min-height:0;">
+            <div class="img-fit"><img src="../../assets/muse/ba_split_face.webp" alt="半脸对照" style="object-position:center 20%;" /></div>
+            <div class="img-fit"><img src="../../assets/muse/char_4angles.webp" alt="多景别锁脸" /></div>
+          </div>
+        </div>
+        <span class="folio">16 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P17: CH.04 XIAOHONGSHU LIVE DELIVERY LOOKBOOK (NO MUSE AI LOGO!) ==================== -->
+    <div class="print-page" id="p17">
+      <section class="board mu-p17">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:var(--vermilion);">04 / DELIVERY</span><span class="t">小红书实投成品节选</span></div>
+          <span class="en">LIVE FEED VISUALS · 3:4 UNCROPPED</span>
+        </div>
+
+        <div class="mu-p17-stage">
+          <div class="mu-p17-hero">
+            <div class="hero-box">
+              <img src="../../assets/muse/feed_window.webp" alt="窗台自然光修护实投" />
+            </div>
+          </div>
+
+          <div class="mu-p17-grid">
+            <div class="mu-p17-tile">
+              <img src="../../assets/muse/feed_stone_open.webp" alt="开盖质地实投" />
+            </div>
+            <div class="mu-p17-tile">
+              <img src="../../assets/muse/ugc_4brands_feed.webp" alt="四品牌横评种草封面" />
+            </div>
+            <div class="mu-p17-tile">
+              <img src="../../assets/muse/feed_box_detail.webp" alt="包装背标细节" />
+            </div>
+            <div class="mu-p17-info">
+              <div>
+                <span style="font-size:9px; font-weight:700; letter-spacing:0.22em; color:var(--vermilion);">LIVE FEED</span>
+                <h3 style="font-family:'EditorialSerif',serif; font-size:24px; font-weight:500; line-height:1.38; color:var(--ink); margin:10px 0 12px;">实投视觉交付</h3>
+                <p style="font-size:12px; line-height:1.82; color:#555962;">
+                  面向小红书信息流的真实投放样张，兼顾自然光质感、膏体细节与瓶身文字清晰度。
+                </p>
+              </div>
+              <div style="border-top:1px solid rgba(17,18,22,0.10); padding-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:11px; color:#4A4E57;">
+                <span>01 窗台修护</span>
+                <span>02 膏体质地</span>
+                <span>03 横评封面</span>
+                <span>04 背标细节</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="folio">17 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P18: CH.05 PINEAPPLE TVC FULL-BLEED COVER (0 BLACK BARS!) ==================== -->
+    <div class="print-page" id="p18">
+      <section class="board tv-p18">
+        <img class="tv-p18-bg" src="../../assets/tvc/tvc_s06_v3.webp" alt="青春方程式 100% NFC 菠萝汁黄金螺旋瓶双瓶主视觉" />
+        <div class="tv-p18-scrim"></div>
+
+        <div class="cin-rail-top">
+          <span><span style="color:#529657;">05</span> · PACKAGING &amp; 15s TVC</span>
+          <span>2.39:1 · 15s FILM</span>
+        </div>
+
+        <div style="position:relative; z-index:6; height:100%; width:520px; padding:88px 0 82px 50px; display:flex; flex-direction:column; justify-content:space-between;">
+          <div style="display:inline-flex; align-items:center; gap:12px;">
+            <span style="background:#233F2E; color:#F7F1D2; padding:7px 14px; font-size:13px; font-weight:700; letter-spacing:0.14em;">青春 √ 方程式</span>
+            <span style="font-size:10.5px; font-weight:700; letter-spacing:0.18em; color:#3E7843; border:1.5px solid #529657; padding:6px 12px; background:rgba(255,255,255,0.78);">100% NFC 菠萝汁</span>
+          </div>
+
+          <div>
+            <h2 style="font-family:'EditorialSerif',serif; font-size:64px; font-weight:600; line-height:1.10; letter-spacing:0.06em; color:#19231B; margin-bottom:14px;">热带出逃<br/>计划</h2>
+            <p style="font-size:13.5px; line-height:1.85; color:#364338; max-width:360px;">
+              以黄金螺旋为灵感的透明玻璃果汁瓶设计，并延伸完成 15 秒商业广告片制作。
+            </p>
+          </div>
+
+          <div style="display:flex; gap:28px; padding-top:16px; border-top:1px solid rgba(25,35,27,0.16); max-width:380px;">
+            <div><div style="font-size:8.5px; font-weight:700; letter-spacing:0.20em; color:#687369;">DURATION</div><div style="font-size:13px; font-weight:600; margin-top:3px;">15s · 6 镜</div></div>
+            <div><div style="font-size:8.5px; font-weight:700; letter-spacing:0.20em; color:#687369;">BOTTLE</div><div style="font-size:13px; font-weight:600; margin-top:3px;">黄金螺旋玻璃瓶</div></div>
+            <div><div style="font-size:8.5px; font-weight:700; letter-spacing:0.20em; color:#687369;">ASPECT</div><div style="font-size:13px; font-weight:600; margin-top:3px;">2.39:1</div></div>
+          </div>
+        </div>
+
+        <div class="cin-rail-bot">
+          <span>青春方程式 · 100% NFC 菠萝汁</span>
+          <span>18 / 22</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== P19: CH.05 GOLDEN SPIRAL BOTTLE REDESIGN (LIGHT CARD!) ==================== -->
+    <div class="print-page" id="p19">
+      <section class="board tv-p19">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:#529657;">05 / PACKAGING</span><span class="t">黄金螺旋瓶型优化</span></div>
+          <span class="en">GOLDEN SPIRAL GLASS BOTTLE</span>
+        </div>
+
+        <div class="tv-p19-grid">
+          <!-- Left Hero: Full 3:4 Master Bottle -->
+          <div class="img-fit" style="background:#F4EED4;">
+            <img src="../../assets/tvc/bottle_golden_v3.webp" alt="黄金螺旋玻璃瓶优化方案" />
+          </div>
+
+          <!-- Middle Column: Early 3D Concept + Light Refined Concept Card -->
+          <div style="display:flex; flex-direction:column; gap:16px; min-height:0;">
+            <div style="background:#FFFFFF; border:1px solid rgba(25,35,27,0.10); overflow:hidden;">
+              <div style="padding:9px 14px; display:flex; justify-content:space-between; font-size:8.5px; font-weight:700; letter-spacing:0.18em; color:#687369; border-bottom:1px solid rgba(25,35,27,0.08);">
+                <span>EARLY 3D CONCEPT</span><span>概念起稿</span>
+              </div>
+              <div style="height:210px; overflow:hidden;"><img src="../../assets/tvc/orig_pineapple_3d.webp" alt="早期螺旋概念3D草图" style="width:100%; height:100%; object-fit:cover; display:block;" /></div>
+            </div>
+
+            <div style="flex:1; background:#FFFFFF; color:#19231B; border:1px solid rgba(25,35,27,0.10); border-top:3px solid #E5B930; padding:24px; display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div style="font-size:9px; font-weight:700; letter-spacing:0.24em; color:#529657;">DESIGN CONCEPT</div>
+                <div style="font-family:'EditorialSerif',serif; font-size:21px; font-weight:600; line-height:1.4; margin:10px 0 12px; color:#19231B;">源于菠萝生长的<br/>黄金螺旋</div>
+                <p style="font-size:11.8px; line-height:1.82; color:#4D5A50;">
+                  菠萝果皮的天然生长纹路本身遵循黄金螺旋规律。将这一自然肌理转化为玻璃瓶壁的立体折光棱纹，直观传递鲜榨果汁的自然与健康；瓶盖亦打破常规竖向防滑纹，采用同向延展的创新螺旋纹设计，强化握持手感与菠萝表皮质感。
+                </p>
+              </div>
+              <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding-top:12px; border-top:1px solid rgba(25,35,27,0.10);">
+                <div><div style="height:18px; background:#FFE661; margin-bottom:4px; border:1px solid rgba(25,35,27,0.08);"></div><span style="font-size:8.5px; color:#687369;">#FFE661</span></div>
+                <div><div style="height:18px; background:#82B982; margin-bottom:4px;"></div><span style="font-size:8.5px; color:#687369;">#82B982</span></div>
+                <div><div style="height:18px; background:#F7F3E3; margin-bottom:4px; border:1px solid rgba(25,35,27,0.10);"></div><span style="font-size:8.5px; color:#687369;">#F7F3E3</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Craft Macro + Fruit Splash -->
+          <div style="display:grid; grid-template-rows:1fr 1fr; gap:16px; min-height:0;">
+            <div class="img-fit"><img src="../../assets/tvc/tvc_s05_v3.webp" alt="黄金螺旋瓶身微距" /></div>
+            <div class="img-fit"><img src="../../assets/tvc/tvc_s03_fruit_splash.webp" alt="鲜榨菠萝汁飞溅" /></div>
+          </div>
+        </div>
+        <span class="folio">19 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P20: CH.05 MASTER 6-SHOT STORYBOARD (LIGHT SUNLIT BOARD!) ==================== -->
+    <div class="print-page" id="p20">
+      <section class="board tv-p20">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:#529657;">05 / STORYBOARD</span><span class="t">15 秒商业广告分镜</span></div>
+          <span class="en">06 SHOTS · 2.39:1</span>
+        </div>
+
+        <div class="sb-grid">
+          <div class="sb-card">
+            <div class="sb-top"><span style="color:#C79310;">SHOT 01</span><span style="color:#7A847B;">00:00 — 00:02</span></div>
+            <div class="sb-frame"><img src="../../assets/tvc/tvc_s01_v3.webp" alt="SHOT 01 都市热浪" /></div>
+            <div class="sb-body">
+              <div style="display:flex; justify-content:space-between; margin-bottom:2px;"><span style="font-family:'EditorialSerif',serif; font-size:15px; font-weight:600; color:#19231B;">都市热浪</span><span style="font-size:9px; font-weight:600; color:#529657;">中景推进</span></div>
+              <p style="font-size:11px; line-height:1.5; color:#556057;">午后窗边举起冰镇菠萝汁，凝露与螺旋瓶壁透出暖金日光。</p>
+            </div>
+          </div>
+
+          <div class="sb-card">
+            <div class="sb-top"><span style="color:#C79310;">SHOT 02</span><span style="color:#7A847B;">00:02 — 00:04</span></div>
+            <div class="sb-frame"><img src="../../assets/tvc/tvc_s02_v3.webp" alt="SHOT 02 拧开瞬间" /></div>
+            <div class="sb-body">
+              <div style="display:flex; justify-content:space-between; margin-bottom:2px;"><span style="font-family:'EditorialSerif',serif; font-size:15px; font-weight:600; color:#19231B;">拧开瞬间</span><span style="font-size:9px; font-weight:600; color:#529657;">高速微距</span></div>
+              <p style="font-size:11px; line-height:1.5; color:#556057;">指尖拧开白色斜纹盖，细密冰雾与果液微粒向四周散开。</p>
+            </div>
+          </div>
+
+          <div class="sb-card">
+            <div class="sb-top"><span style="color:#C79310;">SHOT 03</span><span style="color:#7A847B;">00:04 — 00:07</span></div>
+            <div class="sb-frame"><img src="../../assets/tvc/tvc_s03_fruit_splash.webp" alt="SHOT 03 鲜榨爆汁" /></div>
+            <div class="sb-body">
+              <div style="display:flex; justify-content:space-between; margin-bottom:2px;"><span style="font-family:'EditorialSerif',serif; font-size:15px; font-weight:600; color:#19231B;">鲜榨爆汁</span><span style="font-size:9px; font-weight:600; color:#529657;">高速升格</span></div>
+              <p style="font-size:11px; line-height:1.5; color:#556057;">鲜切菠萝与冰块空中碰撞，迸发通透明亮的果汁浪花。</p>
+            </div>
+          </div>
+
+          <div class="sb-card">
+            <div class="sb-top"><span style="color:#C79310;">SHOT 04</span><span style="color:#7A847B;">00:07 — 00:10</span></div>
+            <div class="sb-frame"><img src="../../assets/tvc/tvc_s04_v3.webp" alt="SHOT 04 热带出逃" style="object-position:center 24%;" /></div>
+            <div class="sb-body">
+              <div style="display:flex; justify-content:space-between; margin-bottom:2px;"><span style="font-family:'EditorialSerif',serif; font-size:15px; font-weight:600; color:#19231B;">热带出逃</span><span style="font-size:9px; font-weight:600; color:#529657;">自然光跟拍</span></div>
+              <p style="font-size:11px; line-height:1.5; color:#556057;">转场至海岛露台，女孩手握螺旋玻璃瓶微笑，腕间映出金色光斑。</p>
+            </div>
+          </div>
+
+          <div class="sb-card">
+            <div class="sb-top"><span style="color:#C79310;">SHOT 05</span><span style="color:#7A847B;">00:10 — 00:12</span></div>
+            <div class="sb-frame"><img src="../../assets/tvc/tvc_s05_v3.webp" alt="SHOT 05 冰透焦散" /></div>
+            <div class="sb-body">
+              <div style="display:flex; justify-content:space-between; margin-bottom:2px;"><span style="font-family:'EditorialSerif',serif; font-size:15px; font-weight:600; color:#19231B;">光影特写</span><span style="font-size:9px; font-weight:600; color:#529657;">微距滑轨</span></div>
+              <p style="font-size:11px; line-height:1.5; color:#556057;">镜头贴近瓶身划过黄金螺旋玻璃棱面，水波折射暖金光影。</p>
+            </div>
+          </div>
+
+          <div class="sb-card">
+            <div class="sb-top"><span style="color:#C79310;">SHOT 06</span><span style="color:#7A847B;">00:12 — 00:15</span></div>
+            <div class="sb-frame"><img src="../../assets/tvc/tvc_s06_v3.webp" alt="SHOT 06 双瓶定格" style="object-position:76% center;" /></div>
+            <div class="sb-body">
+              <div style="display:flex; justify-content:space-between; margin-bottom:2px;"><span style="font-family:'EditorialSerif',serif; font-size:15px; font-weight:600; color:#19231B;">双瓶定格</span><span style="font-size:9px; font-weight:600; color:#529657;">产品落版</span></div>
+              <p style="font-size:11px; line-height:1.5; color:#556057;">双瓶立于浅水石台，左侧留白呈现「青春方程式」品牌落版。</p>
+            </div>
+          </div>
+        </div>
+        <span class="folio">20 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P21: CH.05 FINAL FILM SCREENING & TIMELINE ==================== -->
+    <div class="print-page" id="p21">
+      <section class="board tv-p21">
+        <div class="sec-head">
+          <div class="left"><span class="idx" style="color:#529657;">05 / FINAL FILM</span><span class="t">15 秒商业成片与节奏轴</span></div>
+          <span class="en">2.39:1 FINAL CUT · SCAN TO WATCH</span>
+        </div>
+
+        <div class="tv-p21-top">
+          <a class="tv-screen-hero" href="https://kk-made.github.io/tropical-escape-tvc/" target="_blank" title="点击在线观看 15 秒商业 TVC 成片">
+            <img src="../../assets/tvc/film_endcard_239.webp" alt="青春方程式 15 秒商业 TVC 成片矢量落版终帧" />
+            <span class="tv-play-mark" aria-hidden="true"></span>
+          </a>
+
+          <a class="tv-qr-card" href="https://kk-made.github.io/tropical-escape-tvc/" target="_blank">
+            <div style="width:100%; display:flex; justify-content:space-between; align-items:center; font-size:8.5px; font-weight:700; letter-spacing:0.20em; color:#529657; text-transform:uppercase;">
+              <span>15s TVC</span>
+              <span style="color:#7A847B;">2.39:1</span>
+            </div>
+
+            <img src="../../assets/qr_tvc_online.png" alt="扫码观看《青春方程式 · 热带出逃计划》15秒商业TVC成片" />
+
+            <div style="display:flex; flex-direction:column; gap:4px; align-items:center;">
+              <span style="font-size:13.5px; font-weight:600; color:#19231B; letter-spacing:0.06em;">扫码观看完整成片</span>
+              <span style="font-size:10px; color:#529657; text-decoration:underline; letter-spacing:0.02em;">kk-made.github.io/tropical-escape-tvc</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="tv-p21-mid">
+          <div class="tv-motion-tile">
+            <div class="img-fit"><img src="../../assets/tvc/film_motion_cap_239.webp" alt="成片动态帧 00:02.7 开盖液态飞溅" /></div>
+            <div class="cap-line"><span class="cn">开盖瞬间 · 动态成片截帧</span><span>00:02.7</span></div>
+          </div>
+          <div class="tv-motion-tile">
+            <div class="img-fit"><img src="../../assets/tvc/film_motion_coast_239.webp" alt="成片动态帧 00:07.8 海岸露台举瓶" /></div>
+            <div class="cap-line"><span class="cn">热带出逃 · 动态成片截帧</span><span>00:07.8</span></div>
+          </div>
+        </div>
+
+        <div style="background:#FFFFFF; color:#19231B; border:1px solid rgba(25,35,27,0.10); padding:16px 20px 15px; display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; justify-content:space-between; font-size:9px; font-weight:700; letter-spacing:0.24em; color:#6D776E;">
+            <span><span style="color:#C79310;">15S FINAL CUT</span> // 06 SHOTS</span>
+            <span>120 BPM · TROPICAL ACOUSTIC</span>
+          </div>
+          <div class="tl-tracks">
+            <div class="tl-seg"><span style="font-size:8.5px; font-weight:700; color:#C79310;">00–02s</span><span style="font-size:12px; font-weight:600; color:#19231B;">都市热浪</span><span style="font-size:9.5px; color:#687369;">隔窗低通蓄力</span></div>
+            <div class="tl-seg"><span style="font-size:8.5px; font-weight:700; color:#C79310;">02–03.5s</span><span style="font-size:12px; font-weight:600; color:#19231B;">拧开瞬间</span><span style="font-size:9.5px; color:#687369;">全频释放闪切</span></div>
+            <div class="tl-seg"><span style="font-size:8.5px; font-weight:700; color:#C79310;">03.5–06s</span><span style="font-size:12px; font-weight:600; color:#19231B;">鲜榨爆汁</span><span style="font-size:9.5px; color:#687369;">升格果汁浪涌</span></div>
+            <div class="tl-seg green"><span style="font-size:8.5px; font-weight:700; color:#45874A;">06–09.5s</span><span style="font-size:12px; font-weight:600; color:#19231B;">热带出逃</span><span style="font-size:9.5px; color:#687369;">海风露台转场</span></div>
+            <div class="tl-seg green"><span style="font-size:8.5px; font-weight:700; color:#45874A;">09.5–11.8s</span><span style="font-size:12px; font-weight:600; color:#19231B;">光影特写</span><span style="font-size:9.5px; color:#687369;">螺旋水波焦散</span></div>
+            <div class="tl-seg"><span style="font-size:8.5px; font-weight:700; color:#C79310;">11.8–15s</span><span style="font-size:12px; font-weight:600; color:#19231B;">双瓶定格</span><span style="font-size:9.5px; color:#687369;">矢量品牌落版</span></div>
+          </div>
+        </div>
+        <span class="folio">21 / 22</span>
+      </section>
+    </div>
+
+    <!-- ==================== P22: CONTEMPORARY LIGHT GALLERY COLOPHON ==================== -->
+    <div class="print-page" id="p22">
+      <section class="board neo-close">
+        <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:16px; border-bottom:1px solid var(--hairline); font-size:9.5px; font-weight:600; letter-spacing:0.24em; color:var(--muted); text-transform:uppercase;">
+          <span style="display:inline-flex; align-items:center; gap:8px; color:var(--ink);"><i style="width:7px; height:7px; border-radius:50%; background:var(--vermilion); display:inline-block;"></i> PORTFOLIO · 2026</span>
+          <span>ZHOU XIAOKANG</span>
+        </div>
+
+        <div class="cl-mid">
+          <div>
+            <div style="font-size:10px; font-weight:700; letter-spacing:0.28em; color:var(--vermilion); text-transform:uppercase;">CONTACT</div>
+            <h2 class="cl-title">联系方式</h2>
+            <p class="cl-sub">
+              周萧康 · 视觉传达设计<br/>
+              品牌包装 / 独立产品 UI / 商业视觉
+            </p>
+          </div>
+
+          <div class="cl-card">
+            <div class="cl-row"><span class="k">EMAIL</span><span>2428215638@qq.com</span></div>
+            <div class="cl-row"><span class="k">WECHAT</span><span>_22112112212</span></div>
+            <div class="cl-row"><span class="k">GITHUB</span><a href="https://github.com/kk-made/suxing-focus" target="_blank" style="color:var(--suxing-bronze); text-decoration:underline;">github.com/kk-made/suxing-focus</a></div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; padding-top:4px;">
+              <a href="https://github.com/kk-made/suxing-focus" target="_blank" style="display:flex; gap:10px; align-items:center;">
+                <img src="../../assets/qr_suxing_github.png" alt="GitHub QR" style="width:74px; height:74px; background:#FFFFFF; padding:4px; border:1px solid rgba(17,18,22,0.08); display:block; flex-shrink:0;" />
+                <div style="font-size:10.5px; line-height:1.55; color:#555962;">
+                  <strong style="color:var(--ink); display:block; margin-bottom:2px; font-size:11px;">《溯星》仓库</strong>
+                  源码与 APK
+                </div>
+              </a>
+              <a href="https://kk-made.github.io/tropical-escape-tvc/" target="_blank" style="display:flex; gap:10px; align-items:center;">
+                <img src="../../assets/qr_tvc_online.png" alt="TVC QR" style="width:74px; height:74px; background:#FFFFFF; padding:4px; border:1px solid rgba(17,18,22,0.08); display:block; flex-shrink:0;" />
+                <div style="font-size:10.5px; line-height:1.55; color:#555962;">
+                  <strong style="color:var(--ink); display:block; margin-bottom:2px; font-size:11px;">《青春方程式》</strong>
+                  15s TVC 成片
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; padding-top:16px; border-top:1px solid var(--hairline); font-size:9px; font-weight:600; letter-spacing:0.24em; color:var(--muted); text-transform:uppercase;">
+          <span>ZHOU XIAOKANG · 2026</span>
+          <span>22 / 22</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    if (location.search.indexOf('clean=1') !== -1) {
+      var nav = document.querySelector('.float-nav');
+      if (nav) nav.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

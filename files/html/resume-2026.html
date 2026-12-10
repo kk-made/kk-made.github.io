@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>周萧康 — 个人简历 (2026 正式精修版)</title>
+  <style>
+    @font-face {
+      font-family: "LocalNotoSerifSC";
+      /* local Windows font removed for web deploy */
+      font-weight: 200 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg-screen: #E5EAEF;
+      --paper: #FFFFFF;
+      --ink: #14181C;
+      --ink-body: #3A434C;
+      --muted: #6E7A85;
+      --rule: #DCE3EA;
+      --rule-strong: #C3CFD9;
+      --pine: #1C3549;
+      --pine-mid: #35546C;
+      --pine-tint: #F3F6F9;
+      --pine-border: #D2DCE5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      background: var(--bg-screen);
+      color: var(--ink);
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      padding: 32px 0 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Non-printing floating toolbar */
+    .toolbar {
+      position: fixed;
+      top: 18px;
+      right: 24px;
+      z-index: 100;
+      display: flex;
+      gap: 8px;
+      background: rgba(20, 24, 28, 0.9);
+      backdrop-filter: blur(10px);
+      padding: 7px 10px;
+      border-radius: 999px;
+      box-shadow: 0 10px 28px rgba(15, 25, 35, 0.2);
+    }
+
+    .toolbar a,
+    .toolbar button {
+      border: none;
+      background: transparent;
+      color: #F2F5F8;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      font-family: inherit;
+      transition: background 0.18s ease;
+    }
+
+    .toolbar button.primary {
+      background: var(--pine);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .toolbar button.primary:hover {
+      background: var(--pine-mid);
+    }
+
+    .toolbar a:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Exact A4 Sheet */
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: var(--paper);
+      padding: 13mm 15.5mm 11mm;
+      box-shadow: 0 24px 64px rgba(18, 30, 42, 0.12);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Top Architectural Accent Bar */
+    .page::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.2px;
+      background: linear-gradient(90deg, var(--pine) 0%, var(--pine) 72%, var(--pine-mid) 72%, var(--pine-mid) 100%);
+    }
+
+    .content-flow {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ==================== HEADER ==================== */
+    .header {
+      display: grid;
+      grid-template-columns: 1fr 25.5mm;
+      gap: 7mm;
+      align-items: center;
+      padding-bottom: 4.4mm;
+      border-bottom: 1px solid var(--rule-strong);
+    }
+
+    .header-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 33mm;
+    }
+
+    .identity-top {
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .name-row {
+      display: flex;
+      align-items: baseline;
+      gap: 3.8mm;
+    }
+
+    .name-cn {
+      font-family: "LocalNotoSerifSC", "Source Han Serif SC", "Noto Serif SC", "STSong", serif;
+      font-size: 25.5pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .name-en {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 9.6pt;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+
+    .role-line {
+      display: flex;
+      align-items: center;
+      gap: 2.4mm;
+      font-size: 9.4pt;
+      font-weight: 600;
+      color: var(--pine);
+      letter-spacing: 0.04em;
+    }
+
+    .role-bar {
+      width: 2.6px;
+      height: 10.5px;
+      background: var(--pine);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 42mm 1fr;
+      gap: 1.4mm 4mm;
+      padding-top: 2.4mm;
+      border-top: 0.6pt solid var(--rule);
+      margin-top: 2.4mm;
+      font-size: 8.2pt;
+      color: var(--ink-body);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 2mm;
+    }
+
+    .meta-label {
+      font-size: 7.4pt;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .meta-val {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* Portrait Frame */
+    .photo-frame {
+      width: 25.5mm;
+      height: 34mm;
+      padding: 1mm;
+      background: var(--pine-tint);
+      border: 0.75pt solid var(--rule-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      border: 0.4pt solid #E6ECF1;
+    }
+
+    /* ==================== SECTIONS ==================== */
+    .section {
+      padding-top: 4.5mm;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 2.3mm;
+      margin-bottom: 2.6mm;
+    }
+
+    .sec-num {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--pine);
+      letter-spacing: 0.04em;
+    }
+
+    .sec-title-cn {
+      font-size: 9.7pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--ink);
+    }
+
+    .sec-title-en {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: 6.7pt;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-left: 0.5mm;
+    }
+
+    .sec-line {
+      flex: 1;
+      height: 0.75pt;
+      background: var(--rule);
+      margin-left: 2.4mm;
+      align-self: center;
+    }
+
+    /* ==================== 01 EDUCATION ==================== */
+    .edu-block {
+      background: linear-gradient(90deg, rgba(243, 246, 249, 0.75) 0%, rgba(243, 246, 249, 0.15) 100%);
+      border-left: 2.2px solid var(--pine);
+      padding: 2.3mm 3.4mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+    }
+
+    .edu-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4mm;
+    }
+
+    .edu-title-group {
+      display: flex;
+      align-items: baseline;
+      gap: 3mm;
+    }
+
+    .edu-school {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.04em;
+    }
+
+    .edu-major {
+      font-size: 8.4pt;
+      font-weight: 600;
+      color: var(--pine);
+    }
+
+    .edu-degree {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--pine);
+      background: #FFFFFF;
+      padding: 0.35mm 2.2mm;
+      border: 0.6pt solid var(--pine-border);
+      letter-spacing: 0.05em;
+    }
+
+    .edu-details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9mm;
+      font-size: 8.1pt;
+      line-height: 1.55;
+      color: var(--ink-body);
+    }
+
+    .edu-details strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ==================== 02 SKILLS ==================== */
+    .skill-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 1.55mm;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 22mm 1fr;
+      gap: 3mm;
+      align-items: baseline;
+    }
+
+    .skill-label {
+      font-size: 8.05pt;
+      font-weight: 700;
+      color: var(--pine);
+    }
+
+    .skill-val {
+      font-size: 8.1pt;
+      line-height: 1.52;
+      color: var(--ink-body);
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 1.8mm;
+      margin-top: 2.2mm;
+    }
+
+    .chip {
+      background: var(--pine-tint);
+      border: 0.6pt solid var(--pine-border);
+      padding: 0.6mm 2.4mm;
+      font-size: 7.2pt;
+      font-weight: 500;
+      color: var(--pine);
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    /* ==================== 03 EXPERIENCE & PROJECTS ==================== */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 3.3mm;
+    }
+
+    .exp-item {
+      display: grid;
+      grid-template-columns: 54mm 1fr;
+      gap: 4.8mm;
+      align-items: start;
+      padding-bottom: 2.6mm;
+      border-bottom: 0.5pt solid #EBF0F4;
+    }
+
+    .exp-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .exp-left {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75mm;
+      padding-top: 0.15mm;
+    }
+
+    .exp-company {
+      font-size: 8.75pt;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.36;
+    }
+
+    .exp-role {
+      font-size: 7.9pt;
+      font-weight: 600;
+      color: var(--pine);
+      letter-spacing: 0.02em;
+    }
+
+    .exp-tag {
+      font-size: 7.1pt;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+      margin-top: 0.2mm;
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15mm;
+    }
+
+    .exp-bullets li {
+      font-size: 8.1pt;
+      line-height: 1.56;
+      color: var(--ink-body);
+      padding-left: 3.1mm;
+      position: relative;
+      text-align: justify;
+    }
+
+    .exp-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 2mm;
+      width: 3.3px;
+      height: 3.3px;
+      background: var(--pine);
+      border-radius: 50%;
+    }
+
+    .exp-bullets strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ==================== 04 SUMMARY ==================== */
+    .summary-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.35mm;
+    }
+
+    .summary-list li {
+      font-size: 8.1pt;
+      line-height: 1.58;
+      color: var(--ink-body);
+      padding-left: 3.2mm;
+      position: relative;
+      text-align: justify;
+    }
+
+    .summary-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 2.05mm;
+      width: 4.5px;
+      height: 1.2px;
+      background: var(--pine);
+    }
+
+    .summary-list strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ==================== FOOTER ==================== */
+    .footer {
+      padding-top: 2.5mm;
+      border-top: 0.75pt solid var(--rule-strong);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7pt;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+    }
+
+    .footer .foot-en {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      letter-spacing: 0.1em;
+    }
+
+    .footer strong {
+      color: var(--pine);
+      font-weight: 600;
+    }
+
+    /* ==================== PRINT ==================== */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        box-shadow: none;
+        margin: 0;
+        width: 210mm;
+        height: 297mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="primary" onclick="window.print()">导出高清 A4 PDF</button>
+    <a href="./portfolio-2026.html">查看 2026 全案作品集 →</a>
+  </div>
+
+  <main class="page">
+    <div class="content-flow">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-left">
+          <div class="identity-top">
+            <div class="name-row">
+              <h1 class="name-cn">周萧康</h1>
+              <span class="name-en">Zhou Xiaokang</span>
+            </div>
+            <div class="role-line">
+              <span class="role-bar"></span>
+              <span>视觉传达设计师 · 品牌包装 × AIGC 商业视觉 × 独立数字产品</span>
+            </div>
+          </div>
+
+          <div class="meta-grid">
+            <span class="meta-item"><span class="meta-label">年龄</span><span class="meta-val">22岁</span></span>
+            </span>
+            <span class="meta-item"><span class="meta-label">微信</span><span class="meta-val">_22112112212</span></span>
+            <span class="meta-item"><span class="meta-label">邮箱</span><span class="meta-val">2428215638@qq.com</span></span>
+          </div>
+        </div>
+
+        <div class="photo-frame">
+          <img src="../../assets/id_photo.webp" alt="周萧康证件照" />
+        </div>
+      </header>
+
+      <!-- 01 Education -->
+      <section class="section">
+        <div class="section-head">
+          <span class="sec-num">01</span>
+          <h2 class="sec-title-cn">教育背景与荣誉</h2>
+          <div class="sec-line"></div>
+        </div>
+        <div class="edu-block">
+          <div class="edu-top">
+            <div class="edu-title-group">
+              <span class="edu-school">湖南工业大学</span>
+              <span class="edu-major">包装设计艺术学院 · 视觉传达设计（本科）</span>
+            </div>
+          </div>
+          <div class="edu-details">
+            <div><strong>主修课程：</strong>包装设计专题、品牌视觉识别、广告设计、市场营销、印刷与制版工艺</div>
+            <div><strong>荣誉证书：</strong>校级奖学金 · 系专业排名前 30% · 优秀班干部 · 英语四级（CET-4）· 高中美术教师资格证 · 普通话二级甲等</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 Skills -->
+      <section class="section">
+        <div class="section-head">
+          <span class="sec-num">02</span>
+          <h2 class="sec-title-cn">专业技能与工具链</h2>
+          <div class="sec-line"></div>
+        </div>
+        <div class="skill-rows">
+          <div class="skill-row">
+            <div class="skill-label">平面与视频三维</div>
+            <div class="skill-val">Photoshop · Illustrator · CorelDRAW · InDesign · After Effects · Premiere Pro · 剪映 · Blender</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label">AIGC 商业生态</div>
+            <div class="skill-val">Midjourney · TapNow · Nano Banana · ChatGPT · Omni · Seedance · 即梦 · ComfyUI 商业控图</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label">工艺与 AI 工作流</div>
+            <div class="skill-val">独立完成包装结构刀版绘制、3D 建模渲染、样机打样及展示设计；熟练运用 AI Agent 搭建设计与原型自动化管线</div>
+          </div>
+        </div>
+        <div class="chip-row">
+          <span class="chip">品牌 VI 与展示设计</span>
+          <span class="chip">包装结构刀版与量产</span>
+          <span class="chip">AIGC 商业视觉控图</span>
+          <span class="chip">商业视频分镜与剪辑</span>
+          <span class="chip">独立数字产品 UI/UX</span>
+        </div>
+      </section>
+
+      <!-- 03 Experience & Projects -->
+      <section class="section">
+        <div class="section-head">
+          <span class="sec-num">03</span>
+          <h2 class="sec-title-cn">实践与项目经历</h2>
+          <div class="sec-line"></div>
+        </div>
+        <div class="exp-list">
+          <article class="exp-item">
+            <div class="exp-left">
+              <div class="exp-company">上海华智秒思人工智能科技有限公司</div>
+              <div class="exp-role">AIGC 视觉设计师</div>
+              <div class="exp-tag">商业投放视觉 · 品牌标识 · AI 工作流</div>
+            </div>
+            <ul class="exp-bullets">
+              <li><strong>小红书商业视觉落地：</strong>对接启初、newpage、Giving、松达、戴可思等母婴消费品牌投放项目，运用 AIGC 控图管线产出商业海报、冰感材质合成、真实手持融图及动态短视频，确保瓶身文字清晰与质感精准还原。</li>
+              <li><strong>品牌升级与提效沉淀：</strong>独立设计并落地公司主品牌 Logo（“秒思 Muse AI”矢量规范体系）；系统优化内部 AI 商业出图工作流并撰写教学教程，赋能团队标准化高效产出。</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-left">
+              <div class="exp-company">冉体系科技（深圳）有限公司</div>
+              <div class="exp-role">设计运营</div>
+              <div class="exp-tag">外包装量产 · 跨境电商视觉</div>
+            </div>
+            <ul class="exp-bullets">
+              <li><strong>外包装设计与打样量产：</strong>结合产品特性与包材成本控制，独立完成外包装视觉体系与结构刀版绘制，全程跟进印厂打样、工艺校色与最终批量生产落地。</li>
+              <li><strong>跨境店铺视觉与运营支持：</strong>协助运营阿里巴巴国际站店铺，负责选品上架、详情页信息重构及广告投流素材制作，建立“视觉表达—点击转化”的商业设计闭环。</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-left">
+              <div class="exp-company">菠萝汁包装与商业广告全流程设计</div>
+              <div class="exp-role">项目组课题 · 核心视觉设计</div>
+              <div class="exp-tag">包装结构 · 3D 渲染 · 15s 商业 TVC</div>
+            </div>
+            <ul class="exp-bullets">
+              <li><strong>课题调研与包装全流程落地：</strong>围绕课题组实验确定方案合理性，提取菠萝天然黄金螺旋纹路，运用 PS、Illustrator 与 Blender 完成透明玻璃瓶造型建模、瓶标视觉与成品渲染。</li>
+              <li><strong>宽银幕分镜与商业成片制作：</strong>延伸策划 2.39:1 宽银幕 6 镜商业广告分镜脚本，协同 AI 视频工具链与后期剪辑完成 15 秒商业广告成片交付。</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-left">
+              <div class="exp-company">《溯星》独立离线专注 App</div>
+              <div class="exp-role">独立产品设计与前端开发</div>
+              <div class="exp-tag">UI/UX 设计 · 交互动效 · 体验优化</div>
+            </div>
+            <ul class="exp-bullets">
+              <li><strong>UI/UX 与动效体验设计：</strong>主导核心操作逻辑梳理与交互路径精简，建立日夜双色界面规范与原创图标体系；围绕“无打扰沉浸体验”重点打磨开屏逐笔字标动画、专注成长反馈动效及界面过渡微交互，显著提升操作流畅度与情绪价值。</li>
+              <li><strong>AI 协同落地与细节调优：</strong>借助 AI Agent 工作流独立完成前端实现与真机体验调优，打包发布 Android 安装包并开源，跑通从交互构思、动效设计到可运行产品的完整闭环。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 Self Evaluation -->
+      <section class="section">
+        <div class="section-head">
+          <span class="sec-num">04</span>
+          <h2 class="sec-title-cn">自我评价</h2>
+          <div class="sec-line"></div>
+        </div>
+        <ul class="summary-list">
+          <li><strong>审美与商业落地兼备：</strong>具备包装、VI 与展示等全品类平面设计功底，设计时综合考量品牌定位、产品特性、包材成本与工艺实现，追求高级质感与商业实用性的平衡。</li>
+          <li><strong>AI 赋能全链路交付：</strong>持续深耕 AIGC 商业控图与 AI Agent 自动化工作流，能贯通平面视觉、动态视频至独立数字产品的跨媒介交付，在严控画面质感的同时提升产出效率。</li>
+          <li><strong>踏实稳定与团队协作：</strong>做事细致专注、抗压能力强，具备良好的沟通理解与跨角色配合意识，能够稳定承接并高效推进商业设计项目落地。</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <span><strong>周萧康</strong> · 个人简历</span>
+      <span>完整包装、原创 IP、AIGC 商业视觉及视频案例详见附件作品集</span>
+    </footer>
+  </main>
+</body>
+</html>

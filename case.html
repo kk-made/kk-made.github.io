@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>项目专栏 · 周萧康 2026 作品集</title>
+  <meta name="description" content="周萧康 2026 个人作品集项目专栏 — 品牌包装、AIGC 商业视觉、原创角色 IP 与独立数字产品" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="项目专栏 · 周萧康 2026 作品集" />
+  <meta property="og:description" content="视觉传达设计 · 品牌包装 × AIGC 商业视觉 × 独立数字产品" />
+  <meta property="og:image" content="./og-cover.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta name="asset-base" content="." />
+  <!-- Locally Bundled Variable Fonts (Zero External Google Fonts Dependency) -->
+  <link rel="preload" href="./fonts/RobotoFlex-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./styles/case.bundle.css?v=20261210232459" />
+</head>
+<body>
+  <header class="case-nav" role="banner">
+    <a href="./index.html#work" class="case-back">← 返回作品集首页</a>
+    <nav class="case-switcher" id="caseSwitcher" aria-label="切换项目专栏"></nav>
+    <a
+      href="./files/portfolio-2026.pdf"
+      id="casePdfLink"
+      target="_blank"
+      rel="noopener"
+      class="case-pdf-link"
+    >
+      完整作品集 PDF ↗
+    </a>
+  </header>
+
+  <main class="case-main" id="caseRoot">
+    <!-- Hydrated by js/case.js -->
+  </main>
+
+  <!-- Fullscreen Zoom Lightbox -->
+  <div
+    class="zxk-lightbox"
+    id="galleryLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-label="项目高清大图浏览"
+  >
+    <div class="zxk-lightbox__top">
+      <div>
+        <span class="zxk-lightbox__title" id="lightboxTitle"></span>
+        <span class="zxk-lightbox__counter" id="lightboxCounter"></span>
+      </div>
+      <button type="button" class="zxk-lightbox__close" id="lightboxClose">关闭 ×</button>
+    </div>
+    <div class="zxk-lightbox__stage">
+      <button type="button" class="zxk-lightbox__nav zxk-lightbox__nav--prev" id="lightboxPrev" aria-label="上一张">←</button>
+      <img class="zxk-lightbox__img" id="lightboxImg" alt="" />
+      <button type="button" class="zxk-lightbox__nav zxk-lightbox__nav--next" id="lightboxNext" aria-label="下一张">→</button>
+    </div>
+    <div class="zxk-lightbox__strip" id="lightboxStrip"></div>
+  </div>
+
+  <script defer src="./js/case.bundle.js?v=20261210232459"></script>
+</body>
+</html>
